@@ -1,3 +1,4 @@
-Table of Contents
+# Capstone Topic Ideas
 
-> Put a table of contents for the topics here
+- [Topic 1]()
+- [Topic 2]()
