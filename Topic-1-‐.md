@@ -8,7 +8,7 @@
 
 ## Scope
 
-*text*
+- Collect and analyze phishing emails targeting a specific company
 
 ### References
 
