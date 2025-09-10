@@ -20,4 +20,4 @@ Analyzing phishing attacks against industries and determining the methods used b
 
 ### References
 
-*references*
+https://www.topsec.com/phishing-attacks-in-different-industries-a-comprehensive-overview
