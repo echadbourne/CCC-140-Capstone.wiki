@@ -4,11 +4,14 @@ Many industries today have specific risk requirements that mainstream risk asses
 
 ## Proposed Solution
 
-*text*
+Current risk assessment frameworks can be evaluated in the context of certain industries, perhaps with the help of industry professionals. A new framework can be developed to better fit these industries, if the current popular or mainstream frameworks and controls do not adequately cover the requirements.
 
 ## Scope
 
-- 
+- Analyze current mainstream risk assessment frameworks
+- Contact industry professionals for feedback
+- Assess risk assessment frameworks in context of industries
+- Develop new framework for a chosen industry
 
 ### References
 
