@@ -16,6 +16,7 @@ Current risk assessment frameworks can be evaluated in the context of certain in
 ### References
 
 [*DHS Needs to Improve Risk Assessment Guidance for Critical Infrastructure Sectors*](https://files.gao.gov/reports/GAO-25-107435/index.html)
+https://safetyculture.com/topics/risk-assessment/
 
 Other Ideas:
 - Analyize ATSs - how effective are they?
