@@ -23,3 +23,5 @@ Analyzing phishing attacks against industries and determining the methods used b
 https://www.topsec.com/phishing-attacks-in-different-industries-a-comprehensive-overview
 
 [Paloalto 2025 Global Incident Report](https://www.paloaltonetworks.com/resources/research/unit-42-incident-response-report?utm_source=google-jg-amer-unit42-unrc-unrc&utm_medium=paid_search&utm_campaign=google-unit42-more_prepared-amer-multi-awareness-en&utm_content=7014u000001ZyZbAAK&utm_term=cyber%20threat%20actors&cq_plac=&cq_net=g&gad_source=1&gad_campaignid=21077470788&gbraid=0AAAAADHVeKlJWR2up1wkF6UojWRpt0-Dx&gclid=CjwKCAjwiY_GBhBEEiwAFaghvkyPk-ujGuiPBJq8yPLDD7zxynUyC7LP36pfjLLry03-A7BZLsMUNBoCzScQAvD_BwE)
+
+[FBI Internet Crime Report 2024](https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf)
