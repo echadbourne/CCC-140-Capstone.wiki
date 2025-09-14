@@ -1,6 +1,6 @@
 ## Problem Statement
 
-Phishing is a massive industry that costs many important infrastructure and private companies millions yearly. It also compromises the privacy and security of individuals. Specific analysis of targeted phishing methods based on industry has not yet been done, and focus in this sector can help both individual and industry giants prepare and protect their clientele better.
+Phishing is a massive industry that costs many important infrastructure and private companies millions yearly. In 2024, over 2.7 billion dollars were lost due to Business Emails being compromised[1]. It also compromises the privacy and security of individuals. Specific analysis of targeted phishing methods based on industry has not yet been done, and focus in this sector can help both individual and industry giants prepare and protect their clientele better.
 
 Phishing attacks consist of various methods such as social engineering and pressure tactics, and the actual attack vector and payload. Knowledge of these different aspects will give us a comprehensive understanding of how these attacks work, allowing industries to prevent, prepare for, and recover from these attacks in the future.
 
