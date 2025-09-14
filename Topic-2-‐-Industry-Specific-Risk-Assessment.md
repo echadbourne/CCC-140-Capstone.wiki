@@ -15,12 +15,11 @@ Current risk assessment frameworks can be evaluated in the context of certain in
 
 ### References
 
-[*DHS Needs to Improve Risk Assessment Guidance for Critical Infrastructure Sectors*](https://files.gao.gov/reports/GAO-25-107435/index.html)
+Hinchman, D., Sherman, T. (2024, December 18). DHS Needs to Improve Risk Assessment Guidance for Critical Infrastructure Sectors. Government Accountability Office. https://files.gao.gov/reports/GAO-25-107435/index.html
 
-https://safetyculture.com/topics/risk-assessment/
+Andales, J. (2025, August 7). How to Perform a Risk Assessment. SafetyCulture. https://safetyculture.com/topics/risk-assessment/
 
-https://www.riskwatch.com/industries-risk-management-solution/
-
+(2024, February 9). Top Three Industries that Need and Effective Risk Management Solution. RiskWatch. https://www.riskwatch.com/industries-risk-management-solution/
 
 
 Other Ideas:
