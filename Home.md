@@ -1,3 +1,4 @@
+# Capstone Project
 ## Capstone Topic Ideas
 
 - [Topic 1 - Targeted Phishing Analysis](https://github.com/echadbourne/CCC-140-Capstone/wiki/Topic-1-%E2%80%90-Targeted-Phishing-Analysis)
