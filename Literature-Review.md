@@ -15,7 +15,8 @@ We should each find 1-2 sources before our meeting next week
 Damke, M. (2024, February 17). Project for malware & phishing email analysis | Home lab. Medium. https://medium.com/@mohitrdamke/project-for-malware-phishing-email-analysis-home-lab-by-mohit-damke-625535b79e3b
 https://learn.microsoft.com/en-us/security/operations/incident-response-playbook-phishing
 
-Beth Sources:
+Beth Sources: (I went overkill we dont need all 3)
+
 Legg, Phil, and Tim Blackman. “Tools and Techniques for Improving Cyber
           Situational Awareness of Targeted Phishing Attacks.” 2019 International
           Conference on Cyber Situational Awareness, Data Analytics And Assessment (Cyber
