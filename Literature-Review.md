@@ -25,7 +25,7 @@ F. Çolhak, M. İ. Ecevit and H. Dağ, "Transfer Learning for Phishing Detection
 https://ieeexplore-ieee-org.cobalt.champlain.edu/document/10773490
 
 
-Beth Sources: (I went overkill we dont need all 3)
+Beth Sources:
 
 Legg, Phil, and Tim Blackman. “Tools and Techniques for Improving Cyber Situational Awareness of Targeted Phishing Attacks.” 2019 International Conference on Cyber Situational Awareness, Data Analytics And Assessment (Cyber SA), Cyber Situational Awareness, Data Analytics And Assessment (Cyber SA), 2019 International Conference On, June 2019, pp. 1–4. EBSCOhost, https://doi-org.cobalt.champlain.edu/10.1109/CyberSA.2019.8899406.
 
