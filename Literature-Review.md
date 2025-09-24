@@ -42,4 +42,4 @@ Gradon, K. T., et al. “Electric Sheep on the Pastures of Disinformation and
           2023, pp. 58–61. EBSCOhost,
           https://doi-org.cobalt.champlain.edu/10.1109/MSEC.2023.3255039.
 
-Hoheisel, Raphael et al. “The development of phishing during the COVID-19 pandemic: An analysis of over 1100 targeted domains.” Computers & security vol. 128 (2023): 103158. doi:10.1016/j.cose.2023.103158
+Hoheisel, Raphael et al. “The development of phishing during the COVID-19 pandemic: An analysis of over 1100 targeted domains.” Computers & security vol. 128 (2023): 103158. https://doi:10.1016/j.cose.2023.103158
