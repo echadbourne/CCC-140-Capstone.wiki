@@ -4,8 +4,6 @@
 
 [every major work has it's own paragraph]
 
-[conclusion - summary]
-
 ## References
 
 We need references for analyzing data sets
