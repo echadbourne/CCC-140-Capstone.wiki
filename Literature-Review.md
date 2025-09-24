@@ -15,6 +15,7 @@ We should each find 1-2 sources before our meeting next week
 Damke, M. (2024, February 17). Project for malware & phishing email analysis | Home lab. Medium. https://medium.com/@mohitrdamke/project-for-malware-phishing-email-analysis-home-lab-by-mohit-damke-625535b79e3b
 
 F. Çolhak, M. İ. Ecevit and H. Dağ, "Transfer Learning for Phishing Detection: Screenshot-Based Website Classification," 2024
+https://ieeexplore-ieee-org.cobalt.champlain.edu/document/10773490
 
 https://learn.microsoft.com/en-us/security/operations/incident-response-playbook-phishing
 
