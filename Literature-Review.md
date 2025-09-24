@@ -14,8 +14,7 @@ We should each find 1-2 sources before our meeting next week
 
 Damke, M. (2024, February 17). Project for malware & phishing email analysis | Home lab. Medium. https://medium.com/@mohitrdamke/project-for-malware-phishing-email-analysis-home-lab-by-mohit-damke-625535b79e3b
 
-F. Çolhak, M. İ. Ecevit and H. Dağ, "Transfer Learning for Phishing Detection: Screenshot-Based Website Classification," 2024 9th International Conference on Computer Science and Engineering (UBMK), Antalya, Turkiye, 2024, pp. 1-6, doi: 10.1109/UBMK63289.2024.10773490. keywords: {Uniform resource locators;Computer science;Codes;Accuracy;Phishing;Computational modeling;Transfer learning;Libraries;Computational efficiency;Research and development;phishing detection;pretrained;transfer learning;open dataset;dataset comparison;cybersecurity},
-
+F. Çolhak, M. İ. Ecevit and H. Dağ, "Transfer Learning for Phishing Detection: Screenshot-Based Website Classification," 2024
 
 https://learn.microsoft.com/en-us/security/operations/incident-response-playbook-phishing
 
