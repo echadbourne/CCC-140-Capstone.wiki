@@ -4,12 +4,9 @@
 
 [every major work has it's own paragraph]
 
+Legg and Blackman [5] created visualizations of how a targeted phishing campaign in a University setting spread, to understand the speed and variety of how it spread in a controlled environment. This is similar because it uses familiar things like emails from known contacts to get a victim’s attention with a very simple and short email body. Graphical models over time were able to show the amount of emails sent vs those received, and are helpful for educating the public on how phishing campaigns like this work. This work is beneficial because it uses a collected dataset to analyze the spread of a targeted phishing campaign, but it does not go into how the body of an email in campaigns like this can be constructed to target a specific industry
+
 ## References
-
-We need references for analyzing data sets
-
-We should each find 1-2 sources before our meeting next week
-
 
 Lizzy: 
 
@@ -27,6 +24,6 @@ https://ieeexplore-ieee-org.cobalt.champlain.edu/document/10773490
 
 Beth Sources:
 
-Legg, Phil, and Tim Blackman. “Tools and Techniques for Improving Cyber Situational Awareness of Targeted Phishing Attacks.” 2019 International Conference on Cyber Situational Awareness, Data Analytics And Assessment (Cyber SA), Cyber Situational Awareness, Data Analytics And Assessment (Cyber SA), 2019 International Conference On, June 2019, pp. 1–4. EBSCOhost, https://doi-org.cobalt.champlain.edu/10.1109/CyberSA.2019.8899406.
+5. Legg, Phil, and Tim Blackman. “Tools and Techniques for Improving Cyber Situational Awareness of Targeted Phishing Attacks.” 2019 International Conference on Cyber Situational Awareness, Data Analytics And Assessment (Cyber SA), Cyber Situational Awareness, Data Analytics And Assessment (Cyber SA), 2019 International Conference On, June 2019, pp. 1–4. EBSCOhost, https://doi-org.cobalt.champlain.edu/10.1109/CyberSA.2019.8899406.
 
 Hoheisel, Raphael, et al. “The Development of Phishing during the COVID-19 Pandemic: An Analysis of over 1100 Targeted Domains.” Computers & Security, vol. 128, May 2023. EBSCOhost, https://doi-org.cobalt.champlain.edu/10.1016/j.cose.2023.103158.
