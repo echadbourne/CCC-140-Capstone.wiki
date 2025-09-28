@@ -16,9 +16,9 @@ https://learn.microsoft.com/en-us/security/operations/incident-response-playbook
 
 Eamon:
 
-Gradon, K. T., et al. “Electric Sheep on the Pastures of Disinformation and Targeted Phishing Campaigns: The Security Implications of ChatGPT.” IEEE Security & Privacy, Security & Privacy, IEEE, IEEE Secur. Privacy, vol. 21, no. 3, May 2023, pp. 58–61. EBSCOhost, https://doi-org.cobalt.champlain.edu/10.1109/MSEC.2023.3255039.
+3. Gradon, K. T., et al. “Electric Sheep on the Pastures of Disinformation and Targeted Phishing Campaigns: The Security Implications of ChatGPT.” IEEE Security & Privacy, Security & Privacy, IEEE, IEEE Secur. Privacy, vol. 21, no. 3, May 2023, pp. 58–61. EBSCOhost, https://doi-org.cobalt.champlain.edu/10.1109/MSEC.2023.3255039.
 
-F. Çolhak, M. İ. Ecevit and H. Dağ, "Transfer Learning for Phishing Detection: Screenshot-Based Website Classification," 2024
+4. F. Çolhak, M. İ. Ecevit and H. Dağ, "Transfer Learning for Phishing Detection: Screenshot-Based Website Classification," 2024
 https://ieeexplore-ieee-org.cobalt.champlain.edu/document/10773490
 
 
