@@ -2,7 +2,7 @@
 
 [introduction]
 
-[every major work has it's own paragraph]
+Damke, Mohit [1] desccirbed a project for malware and phishing email anyalsis built in a home enviroment.  The project involves setting up a acontrolled sandbox environment to collect, detonate, and study a phishing email along with it's attachments and embedded links. Damke starts by downloading a malware link in his sandbox and attaching it to a bate email. He then delves into that email using wordpress, he was able to extract the IP adress, domain, company information, etc. TThe lab covers malware anyalsis using tools  This work is beneficial because it gives guidance on different tools for  email anyalsis in a home enviroment.
 
 Gradon [3] described the impact of ChatGPT and other LLMs on cybercrimes, specifically for disinformation and phishing campaigns. Over the last decade there has been a shift to professional, state-sponsored disinformation campaigns following the Gerasimov doctrine, which aims to undermine the legitimacy of a government to its citizens, during the events of the COVID-19 pandemic, the last few US elections, and the ongoing Ukraine war. Due to the vast amount of datasets that these LLMs are trained on, threat actors can generate realistic emails and scenarios which incorporate a variety of social engineering techniques while also using correct grammar and spelling. There are restrictions in place to prevent the generation of harmful content, however Gradon easily bypassed it by restructuring the prompt to indicate it was for educational purposes. This work is beneficial because it analyzes the variety of different social engineering techniques used in these generated phishing emails, however it focuses primarily on the use of LLMs and does not investigate the phishing emails based on the industry that it is targeting.
 
@@ -14,11 +14,10 @@ Hoheisel, Raphael, et al [6] analyzed various phishing emails and phishing campa
 
 ## References
 
-Lizzy: 
 
-Damke, M. (2024, February 17). Project for malware & phishing email analysis | Home lab. Medium. https://medium.com/@mohitrdamke/project-for-malware-phishing-email-analysis-home-lab-by-mohit-damke-625535b79e3b
+1. Damke, M.  "Project for malware & phishing email analysis, Home lab. Medium." 2024, February 17. https://medium.com/@mohitrdamke/project-for-malware-phishing-email-analysis-home-lab-by-mohit-damke-625535b79e3b
 
-https://learn.microsoft.com/en-us/security/operations/incident-response-playbook-phishing
+2. Microsoft. “Phishing Investigation.” Microsoft Learn, 6 Nov. 2024,https://learn.microsoft.com/en-us/security/operations/incident-response-playbook-phishing
 
 3. Gradon, K. T., et al. “Electric Sheep on the Pastures of Disinformation and Targeted Phishing Campaigns: The Security Implications of ChatGPT.” IEEE Security & Privacy, Security & Privacy, IEEE, IEEE Secur. Privacy, vol. 21, no. 3, May 2023, pp. 58–61. EBSCOhost, https://doi-org.cobalt.champlain.edu/10.1109/MSEC.2023.3255039.
 
