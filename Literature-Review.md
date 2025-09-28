@@ -1,6 +1,6 @@
 ## Review of Prior Work
 
-[introduction]
+To the best of our knowledge there is no major or centralized source of information regarding phishing attacks, with most information being found in an array of yearly reports created by different organizations. There is also no standardized public dataset for phishing attacks, with many studies using a collection of outdated datasets[4]. Most studies regarding the structure of phishing attacks are focused on either AI implementation or a specific industry in a particular location or event[4, 5, 6]. To the best of our knowledge, there is no study regarding the structure of phishing attacks compared across different targeted industries. 
 
 Damke, Mohit [1] described a project for malware and phishing email analysis built in a home environment.  The project involves setting up a controlled sandbox environment to collect, detonate, and study a phishing email along with its attachments and embedded links. Damke starts by downloading a malware link in his sandbox and attaching it to a bait email. He then delves into that email using WordPress, he was able to extract the IP address, domain, company information, etc. The lab covers malware analysis using tools. This work is beneficial because it gives guidance on different tools for email analysis in a home environment.
 
