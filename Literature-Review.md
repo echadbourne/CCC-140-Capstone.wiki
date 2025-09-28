@@ -18,16 +18,11 @@ Damke, M. (2024, February 17). Project for malware & phishing email analysis | H
 
 https://learn.microsoft.com/en-us/security/operations/incident-response-playbook-phishing
 
-Eamon:
-
 3. Gradon, K. T., et al. “Electric Sheep on the Pastures of Disinformation and Targeted Phishing Campaigns: The Security Implications of ChatGPT.” IEEE Security & Privacy, Security & Privacy, IEEE, IEEE Secur. Privacy, vol. 21, no. 3, May 2023, pp. 58–61. EBSCOhost, https://doi-org.cobalt.champlain.edu/10.1109/MSEC.2023.3255039.
 
 4. F. Çolhak, M. İ. Ecevit and H. Dağ, "Transfer Learning for Phishing Detection: Screenshot-Based Website Classification," 2024
 https://ieeexplore-ieee-org.cobalt.champlain.edu/document/10773490
 
-
-Beth Sources:
-
 5. Legg, Phil, and Tim Blackman. “Tools and Techniques for Improving Cyber Situational Awareness of Targeted Phishing Attacks.” 2019 International Conference on Cyber Situational Awareness, Data Analytics And Assessment (Cyber SA), Cyber Situational Awareness, Data Analytics And Assessment (Cyber SA), 2019 International Conference On, June 2019, pp. 1–4. EBSCOhost, https://doi-org.cobalt.champlain.edu/10.1109/CyberSA.2019.8899406.
 
-Hoheisel, Raphael, et al. “The Development of Phishing during the COVID-19 Pandemic: An Analysis of over 1100 Targeted Domains.” Computers & Security, vol. 128, May 2023. EBSCOhost, https://doi-org.cobalt.champlain.edu/10.1016/j.cose.2023.103158.
+6. Hoheisel, Raphael, et al. “The Development of Phishing during the COVID-19 Pandemic: An Analysis of over 1100 Targeted Domains.” Computers & Security, vol. 128, May 2023. EBSCOhost, https://doi-org.cobalt.champlain.edu/10.1016/j.cose.2023.103158.
