@@ -1,1 +1,31 @@
-[]
+We will collect and analyze phishing email datasets based on industry, and create a set of guidelines per industry. We will look at the structure and techniques used, in addition to analyzing any malware we come across. We will also create our own dataset of emails targeting a specific industry.
+
+## Experimental Environment
+
+A virtual environment with Kali Linux, Windows 10, and a Firewall
+
+### Accounts
+
+Two email accounts, one per focused industry (ex banking and healthcare)
+ - Email 1 - Industry 1
+ - Email 2 - Industry 2
+
+## Setup
+
+We will verify that our virtual environment is properly set up for email and malware analysis
+
+### Initial Analysis
+
+We will go through the existing datasets and analyze techniques and structure of phishing emails
+
+### Malware Analysis
+
+Any malware we come across will be analyzed here
+
+### Conclusion of Pt 1
+
+Our initial guidelines will be created here
+
+## Collecting Our own Dataset
+
+We collect our own dataset and test the guidelines that we created in the last part against a live example, and add, edit, change whatever we need to.
