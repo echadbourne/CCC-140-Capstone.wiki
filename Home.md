@@ -7,3 +7,8 @@
 ## Literature Review
 
 [[Literature Review]]
+
+## Methodology
+
+[[Methodology]]
+
