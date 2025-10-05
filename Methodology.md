@@ -13,7 +13,7 @@ Email Analysis:
 Malware Analysis:
  - [PEStudio](https://www.winitor.com/download): Free Static Analysis Tool for PE files.
  - [Strings](https://learn.microsoft.com/en-us/sysinternals/downloads/strings): Free tool which extracts strings and text from files.
- - [CAPEV2](https://github.com/kevoreilly/CAPEv2) - Free automated sandbox system for capturing and analyzing malware, based on Cuckoo Sandbox.
+ - [CAPEV2](https://github.com/kevoreilly/CAPEv2): Free automated sandbox system for capturing and analyzing malware, based on Cuckoo Sandbox.
 
 ### Accounts
 
