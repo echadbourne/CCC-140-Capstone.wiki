@@ -5,8 +5,12 @@ We will collect and analyze phishing email datasets based on industry, and creat
 A virtual environment with Kali Linux, Windows 10, and a Firewall
 
 Tools we might want:
+Email Analysis:
  - [EML Analyzer](https://eml-analyzer.herokuapp.com/#/)
  - [ThePhish](https://github.com/emalderson/ThePhish)
+Malware Analysis:
+ - [PEStudio](https://www.winitor.com/download)
+ - [Strings](https://learn.microsoft.com/en-us/sysinternals/downloads/strings)
 
 ### Accounts
 
