@@ -6,6 +6,7 @@ A virtual environment with Kali Linux, Windows 10, and a Firewall
 
 Tools we might want:
  - [EML Analyzer](https://eml-analyzer.herokuapp.com/#/)
+ - [ThePhish](https://github.com/emalderson/ThePhish)
 
 ### Accounts
 
