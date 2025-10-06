@@ -4,7 +4,7 @@ We will collect and analyze phishing email datasets based on industry, and creat
 
 A virtual environment with Kali Linux, Windows 10, and a Firewall
 
-Tools we might want:
+Below are the tools we may use:
 
 Email Analysis:
  - [EML Analyzer](https://eml-analyzer.herokuapp.com/#/): Free tool used for .EML file inspection and extraction, can be used both online and in command line
