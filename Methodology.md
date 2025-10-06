@@ -21,6 +21,14 @@ Two email accounts, one per focused industry (ex banking and healthcare)
  - Email 1 - Industry 1
  - Email 2 - Industry 2
 
+Some industries we might focus on researching:
+ - Healthcare
+ - Finance and Insurance
+ - Manufacturing
+ - Education
+
+Helpful Source: [2024 Phishing By Industry Benchmarking Report](https://formits.com/wp-content/uploads/2024/06/2024-Phishing-by-Industry-Benchmarking-Report-EN_US.pdf)
+
 ## Setup
 
 We will verify that our virtual environment is properly set up for email and malware analysis
