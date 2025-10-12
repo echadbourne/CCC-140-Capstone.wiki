@@ -1,1 +1,5 @@
 # Project Report #1
+This week, we have started preparing the materials needed for the project.
+* Downloaded the different email datasets to be analyzed
+* Sent an email requesting the virtual machines needed for the project
+* Downloaded the analysis tools needed for the project
