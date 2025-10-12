@@ -13,4 +13,4 @@
 [[Methodology]]
 
 ## Project Reports
-- [[Project Report 1] 10/12/25
+- [[Project Report 1]] 10/12/25
