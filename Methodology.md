@@ -2,7 +2,7 @@ We will collect and analyze phishing email datasets based on industry, and creat
 
 ## Experimental Environment
 
-A virtual environment with Kali Linux, Windows 10, and a Firewall
+A virtual environment with Kali Linux, Windows 10
 
 Below are the tools we may use:
 
