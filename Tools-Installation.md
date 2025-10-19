@@ -1,9 +1,9 @@
 # Tools Installation
 
 ## Windows
-### PE Studio
+### PE Studio (Version 9.61)
 
-### Strings
+### Strings (Version 2.54)
 
 ## Linux
 ### The Phish
