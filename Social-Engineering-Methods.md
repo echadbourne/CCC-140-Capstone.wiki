@@ -12,7 +12,8 @@ This is the most common form of phishing, as it is low effort and is often send 
 - These are much higher effort, and are designed to get specific credentials when targeting an organization
 
 ### Pressure Tactics
-- []
+- Artificial Time limits - things like an expiring deal, or negative action that will be taken if the victim doesn't respond in a few days
+- Pressuring Wording - An Action must be taken "Now" or similar
 
 ### Moving Offsite
 - This involves getting the victim to interact with a scammer via a different method of communication, ex by phone or by video call
