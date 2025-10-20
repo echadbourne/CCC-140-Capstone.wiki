@@ -9,11 +9,11 @@
 * Navigate to the directory where the String program is stored, open a command line within that directory, and then run the command ``strings64.exe``
 * Accept the Conditions
 ## Linux
-### The Phish
+### The Phish (WIP)
 #### Docker Installation
-* WIP
-### CAPEV2
-* WIP
+* 
+### CAPEV2 (WIP)
+* 
 
 
 # Sources
