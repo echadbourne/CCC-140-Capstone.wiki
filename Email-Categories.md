@@ -4,3 +4,6 @@
   - PayPal
   - Discover
   - Capital One
+
+- Mailing
+  - DHL
