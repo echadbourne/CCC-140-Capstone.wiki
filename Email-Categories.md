@@ -2,3 +2,5 @@
 - Banking
   - USAA
   - PayPal
+  - Discover
+  - Capital One
