@@ -19,8 +19,11 @@
   "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/debian \
   $(. /etc/os-release && echo "$VERSION_CODENAME") stable" | \
   sudo tee /etc/apt/sources.list.d/docker.list > /dev/null``
+* ``sudo apt-get update``
 #### Container Installation
-*
+* ``git clone https://github.com//emalderson/ThePhish.git``
+* ``cd ThePhish/docker``
+* ``docker-compose up``
 ### CAPEV2 (WIP)
 * Reference: https://capev2.readthedocs.io/en/latest/installation/index.html
 
