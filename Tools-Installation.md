@@ -30,9 +30,11 @@ sudo apt-get update
 sudo apt-get install docker-ce
 ```
 #### Container Installation
-* ``git clone https://github.com//emalderson/ThePhish.git``
-* ``cd ThePhish/docker``
-* ``docker-compose up``
+```
+git clone https://github.com//emalderson/ThePhish.git
+cd ThePhish/docker
+docker-compose up
+```
 ### CAPEV2 (WIP)
 * Reference: https://capev2.readthedocs.io/en/latest/installation/index.html
 
