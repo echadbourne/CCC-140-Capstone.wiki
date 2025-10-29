@@ -39,6 +39,15 @@ $ sudo ./kvm-qemu.sh all <username> | tee kvm-qemu.log
 ```
 Once the script runs, reboot the machine
 
+Install Virtual Machine Manager with the following command:
+```
+$ sudo ./kvm-qemu.sh virtmanager <username> | tee kvm-qemu-virt-manager.log
+```
+Reboot again after installation
+
+#### Installaing CAPE
+[]
+
 # Sources
 * [Kali Docker Installation](https://www.kali.org/docs/containers/installing-docker-on-kali/)
 * [Debian Docker Installation](https://docs.docker.com/engine/install/debian/#install-from-a-package)
