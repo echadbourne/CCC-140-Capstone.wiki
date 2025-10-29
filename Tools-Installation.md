@@ -28,6 +28,16 @@
 ### CAPEV2 (WIP)
 * Reference: https://capev2.readthedocs.io/en/latest/installation/index.html
 
+#### Installing KVM:
+Download the installation script here: [kvm-qemu.sh](https://github.com/kevoreilly/CAPEv2/blob/master/installer/kvm-qemu.sh#L37)
+* Replace the `<WOOT>` Instances with QEMU since this is a laboratory environment and not for production
+
+Make the script executable and run it with the below commands:
+```
+$ sudo chmod a+x kvm-qemu.sh
+$ sudo ./kvm-qemu.sh all <username> | tee kvm-qemu.log
+```
+Once the script runs, reboot the machine
 
 # Sources
 * [Kali Docker Installation](https://www.kali.org/docs/containers/installing-docker-on-kali/)
