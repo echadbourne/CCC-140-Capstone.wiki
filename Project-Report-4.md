@@ -6,5 +6,5 @@ Progress:
 
 # Resources
 * [[Potential Malware Sources]]
-* (CAPE Documentation)[https://github.com/echadbourne/CCC-140-Capstone/wiki/Tools-Installation#capev2-wip]
+* [CAPE Documentation](https://github.com/echadbourne/CCC-140-Capstone/wiki/Tools-Installation#capev2-wip)
 
