@@ -13,4 +13,6 @@
   - Linguistics
   - Research
   - Languages
-  - Apple/Mac?
+  - Apple
+  - Macbook/Macintosh
+  - Phonetic
