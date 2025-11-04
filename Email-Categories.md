@@ -5,6 +5,7 @@
   - Discover
   - Capital One
   - Chase Bank
+  - NatWest
 
 - Mailing
   - DHL
