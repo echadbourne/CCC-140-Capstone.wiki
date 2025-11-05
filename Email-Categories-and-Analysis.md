@@ -20,4 +20,8 @@ Ling dataset
 - General spam
 - Unrelated to linguistics
 
+Enron dataset
+- Fake Banks/Lending
+- 
+
 Are the tactics in the email related to industry?
