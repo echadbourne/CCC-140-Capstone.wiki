@@ -11,11 +11,3 @@
 - Mailing
   - DHL
 
-- Academic
-  - M.A.
-  - Linguistics
-  - Research
-  - Languages
-  - Apple
-  - Macbook/Macintosh
-  - Phonetic
