@@ -11,3 +11,7 @@
 - Mailing
   - DHL
 
+Ling dataset
+- Advertising products or services
+- General spam
+- Unrelated to linguistics
