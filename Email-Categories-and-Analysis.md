@@ -11,6 +11,10 @@
 - Mailing
   - DHL
 
+## Notes for datasets
+
+Are the tactics in the email related to industry?
+
 Ling dataset
 - Advertising products or services
 - General spam
