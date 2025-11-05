@@ -15,3 +15,5 @@ Ling dataset
 - Advertising products or services
 - General spam
 - Unrelated to linguistics
+
+Are the tactics in the email related to industry?
