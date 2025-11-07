@@ -17,6 +17,9 @@ Are the tactics in the email related to industry?
 
 Ling dataset
 - Advertising products or services
+  - Email or Technology related
+  - Explicit services and solicitations
+  - Enter to Win/free money type advertisements
 - General spam - Unrelated to linguistics
 
 Enron dataset
