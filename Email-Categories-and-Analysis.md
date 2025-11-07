@@ -20,7 +20,9 @@ Ling dataset
   - Email or Technology related
   - Explicit services and solicitations
   - Enter to Win/free money type advertisements
+  - "Business Opportunities"
 - General spam - Unrelated to linguistics
+  - "Wrong Email"
 
 Enron dataset
 - Fake Banks/Lending
