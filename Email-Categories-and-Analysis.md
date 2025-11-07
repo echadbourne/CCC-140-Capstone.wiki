@@ -17,8 +17,7 @@ Are the tactics in the email related to industry?
 
 Ling dataset
 - Advertising products or services
-- General spam
-- Unrelated to linguistics
+- General spam - Unrelated to linguistics
 
 Enron dataset
 - Fake Banks/Lending
