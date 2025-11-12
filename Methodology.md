@@ -28,14 +28,14 @@ We will verify that our virtual environment is properly set up for email and mal
 
 We will go through the existing datasets and analyze techniques and structure of phishing emails
 
-### Malware Analysis
+### Filtering Script
 
-Any malware we come across will be analyzed here
+We will build a script to aid in the categorization and analysis of emails, to better identify phishing emails.
 
 ### Conclusion of Pt 1
 
 Our initial guidelines will be created here
 
-## Collecting Our own Dataset
+## Chrome Extension
 
-We collect our own dataset and test the guidelines that we created in the last part against a live example, and add, edit, change whatever we need to.
+Once we have a reliable filtering script to help identify phishing emails, we can convert it to a Google Chrome Extension for others to use
