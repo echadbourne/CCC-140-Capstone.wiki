@@ -2,7 +2,7 @@
 
 ## Windows
 
-> These tools are no longer used in the project
+> These Windows tools are no longer used in the project
 
 ### PE Studio Basic (Version 9.61)
 * Navigate to https://www.winitor.com/download to download the most recent version of PE Studio basic
