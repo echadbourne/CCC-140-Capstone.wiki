@@ -1,6 +1,9 @@
 # Tools Installation
 
 ## Windows
+
+> These tools are no longer used in the project
+
 ### PE Studio Basic (Version 9.61)
 * Navigate to https://www.winitor.com/download to download the most recent version of PE Studio basic
 * Navigate to the directory where PE Studio is stored and execute the ``pestudio.exe`` file
