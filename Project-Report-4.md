@@ -4,6 +4,8 @@ Progress:
 - Categorizing emails
 - Found potential malware for future created emails
 
+> NOTE: We decided to shift scope after this progress report. We are no longer analyzing malware and are instead focusing on creating a script to filter phishing emails based on industry. As such, CAPE and many of our tools were eliminated from the project
+
 # Resources
 * [[Potential Malware Sources]]
 * [CAPE Documentation](https://github.com/echadbourne/CCC-140-Capstone/wiki/Tools-Installation#capev2-wip)
