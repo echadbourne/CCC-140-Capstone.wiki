@@ -1,4 +1,4 @@
-We will collect and analyze phishing email datasets based on industry, and create a set of guidelines per industry. We will look at the structure and techniques used, in addition to analyzing any malware we come across. We will also create our own dataset of emails targeting a specific industry.
+We will collect and analyze phishing email datasets based on industry, and create a set of guidelines per industry. We will look at the structure and techniques used, for eventual filtering. Final goal will be to create a Google Chrome extension to filter phishing emails based on industry.
 
 ## Experimental Environment
 
