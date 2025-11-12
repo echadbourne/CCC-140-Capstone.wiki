@@ -10,22 +10,13 @@ Email Analysis:
  - [EML Analyzer](https://eml-analyzer.herokuapp.com/#/): Free tool used for .EML file inspection and extraction, can be used both online and in command line
  - [ThePhish](https://github.com/emalderson/ThePhish): Free python tool which automates the analysis of phishing emails
 
-Malware Analysis:
- - [PEStudio](https://www.winitor.com/download): Free Static Analysis Tool for PE files.
- - [Strings](https://learn.microsoft.com/en-us/sysinternals/downloads/strings): Free tool which extracts strings and text from files.
- - [CAPEV2](https://github.com/kevoreilly/CAPEv2): Free automated sandbox system for capturing and analyzing malware, based on Cuckoo Sandbox.
-
 ### Accounts
-
-Two email accounts, one per focused industry (ex banking and healthcare)
- - Email 1 - Industry 1
- - Email 2 - Industry 2
 
 Some industries we might focus on researching:
  - Healthcare
  - Finance and Insurance
  - Manufacturing
- - Education
+ - Education - Can use data from Champlain
 
 Helpful Source: [2024 Phishing By Industry Benchmarking Report](https://formits.com/wp-content/uploads/2024/06/2024-Phishing-by-Industry-Benchmarking-Report-EN_US.pdf)
 
