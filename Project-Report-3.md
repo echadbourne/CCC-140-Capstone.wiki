@@ -4,5 +4,5 @@
 - Started categorizing emails
 
 ## Resources
-- [[Email Categories]]
+- [[Email Categories and Analysis]]
 - [[Tools Installation]]
