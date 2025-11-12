@@ -22,7 +22,18 @@ Helpful Source: [2024 Phishing By Industry Benchmarking Report](https://formits.
 
 ## Setup
 
-We will verify that our virtual environment is properly set up for email and malware analysis
+Tools installed on the Kali Linux VM
+- ThePhish
+- EML Analyzer
+
+Dataset Acquired:
+- Enron - Banking, from 2005
+- Ling - Linguist List Online, early 2000s
+- SpamAssasin - Developed by the Apache Software Foundation from 2002 to 2006
+- CEAS_08 - From the CEAS 2008 Challenge Lab Evaluation Corpus
+- Nazario - "Balanced dataset from different sources," less useful for phishing, early 2000s
+
+
 
 ### Initial Analysis
 
