@@ -10,7 +10,7 @@ Email Analysis:
  - [EML Analyzer](https://eml-analyzer.herokuapp.com/#/): Free tool used for .EML file inspection and extraction, can be used both online and in command line
  - [ThePhish](https://github.com/emalderson/ThePhish): Free python tool which automates the analysis of phishing emails
 
-### Accounts
+### Industries
 
 Some industries we might focus on researching:
  - Healthcare
