@@ -40,6 +40,8 @@ Datasets from: [kaggle.com](https://www.kaggle.com/datasets/naserabdullahalam/ph
 We will go through the existing datasets and analyze techniques and structure of phishing emails. Some keywords and notes can be found here:
 - [[Email Categories and Analysis]]
 
+Information from these initial analysis can be used to start the framework of the filtering script. Once that is in place, it can be refined.
+
 ### Filtering Script
 
 We will build a python script to aid in the categorization and analysis of emails, to better identify phishing emails.
