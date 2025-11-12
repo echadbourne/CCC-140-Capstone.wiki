@@ -11,7 +11,7 @@ This topic also focuses on specific industries, but is on risk assessment rather
 
 To our knowledge, there is no prior analysis of phishing campaigns based on industry. There have been analysis of specific phishing campaigns, and the various methods used to spread malware and chainmail through email based on political and environmental factors, but not on methods targeting specific industries. Our full literature review can be found below:
 
-[[Literature Review]]
+#### [[Literature Review]]
 
 ## Methodology
 
@@ -27,7 +27,7 @@ Industries we are most focused on include
 
 More details of the Methodology can be found on the page:
 
-[[Methodology]]
+#### [[Methodology]]
 
 > Our methodology changed a bit when we changed scope, this should be accurately reflected
 
@@ -35,9 +35,8 @@ More details of the Methodology can be found on the page:
 
 We also tool the time to build up some other resources for ourselves, such as general social engineering methods (often used in phishing emails) and documentation on the tools we used. Those can be found here:
 
-[[Social Engineering Methods]]
-
-[[Tools Installation]]
+- [[Social Engineering Methods]]
+- [[Tools Installation]]
 
 > Originally there were more tools, but we removed the documentation for the tools we are no longer using
 
