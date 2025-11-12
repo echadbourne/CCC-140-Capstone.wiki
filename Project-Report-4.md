@@ -5,6 +5,7 @@ Progress:
 - Found potential malware for future created emails
 
 > NOTE: We decided to shift scope after this progress report. We are no longer analyzing malware and are instead focusing on creating a script to filter phishing emails based on industry. As such, CAPE and many of our tools were eliminated from the project
+> Documentation on the new script can be found here: [[PhishPhilter Documentation]]
 
 # Resources
 * [[Potential Malware Sources DEPRECATED]]
