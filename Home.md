@@ -31,8 +31,21 @@ More details of the Methodology can be found on the page:
 
 [[Methodology]]
 
+> Our methodology changed a bit when we changed scope, this should be accurately reflected
+
+## Other Research and Information
+
+We also tool the time to build up some other resources for ourselves, such as general social engineering methods (often used in phishing emails) and documentation on the tools we used. Those can be found here:
+
+[[Social Engineering Methods]]
+
+[[Tools Installation]]
+
+> Originally there were more tools, but we removed the documentation for the tools we are no longer using
+
 ## Project Reports
 - [[Project Report 1]] 10/12/25
 - [[Project Report 2]] 10/19/25
 - [[Project Report 3]] 10/26/25
 - [[Project Report 4]] 11/2/25
+  - After this progress report we changed scope
