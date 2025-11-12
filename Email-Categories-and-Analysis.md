@@ -11,6 +11,8 @@
 - Mailing
   - DHL
 
+- Education
+
 ## Notes for datasets
 
 Are the tactics in the email related to industry?
