@@ -1,4 +1,4 @@
-# Phishphiler Capstone - Industry Targeted Phishing Filter
+# Phishphilter Capstone - Industry Targeted Phishing Filter
 ## Capstone Topic Ideas
 
 [Topic 1 - Targeted Phishing Analysis](https://github.com/echadbourne/CCC-140-Capstone/wiki/Topic-1-%E2%80%90-Targeted-Phishing-Analysis)
