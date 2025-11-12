@@ -1,4 +1,4 @@
-# Phishphilter Capstone - Industry Targeted Phishing Filter
+# PhishPhilter Capstone - Industry Targeted Phishing Filter
 ## Capstone Topic Ideas
 
 This topic looks at phishing campaigns and methods targeting specific industries, and was our first choice.
@@ -37,6 +37,7 @@ We also tool the time to build up some other resources for ourselves, such as ge
 
 - [[Social Engineering Methods]]
 - [[Tools Installation]]
+- [[PhishPhilter Documentation]]
 
 > Originally there were more tools, but we removed the documentation for the tools we are no longer using
 
