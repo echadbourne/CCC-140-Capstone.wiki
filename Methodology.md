@@ -26,7 +26,7 @@ Tools installed on the Kali Linux VM
 - ThePhish
 - EML Analyzer
 
-Dataset Acquired:
+Datasets Acquired:
 - Enron - Banking, from 2005
 - Ling - Linguist List Online, early 2000s
 - SpamAssasin - Developed by the Apache Software Foundation from 2002 to 2006
