@@ -30,7 +30,7 @@ We will go through the existing datasets and analyze techniques and structure of
 
 ### Filtering Script
 
-We will build a script to aid in the categorization and analysis of emails, to better identify phishing emails.
+We will build a python script to aid in the categorization and analysis of emails, to better identify phishing emails.
 
 ### Conclusion of Pt 1
 
