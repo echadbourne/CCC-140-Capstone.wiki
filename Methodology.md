@@ -26,7 +26,8 @@ We will verify that our virtual environment is properly set up for email and mal
 
 ### Initial Analysis
 
-We will go through the existing datasets and analyze techniques and structure of phishing emails
+We will go through the existing datasets and analyze techniques and structure of phishing emails. Some keywords and notes can be found here:
+- [[Email Categories and Analysis]]
 
 ### Filtering Script
 
