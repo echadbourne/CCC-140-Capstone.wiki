@@ -17,6 +17,18 @@ To our knowledge, there is no prior analysis of phishing campaigns based on indu
 
 ## Methodology
 
+We will collect and analyze phishing email datasets based on industry, and create a set of guidelines per industry. We will look at the structure and techniques used, for eventual filtering. Final goal will be to create a Google Chrome extension to filter phishing emails based on industry.
+
+Our experimental environment consists of a Windows 10 VM and a Kali Linux VM. Tools Include:
+- ThePhish
+- EML Analyzer
+
+Industries we are most focused on include
+- Banking/Insurance - Enron Dataset
+- Education - Champlain College
+
+More details of the Methodology can be found on the page:
+
 [[Methodology]]
 
 ## Project Reports
