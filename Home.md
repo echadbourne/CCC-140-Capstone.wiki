@@ -1,13 +1,11 @@
 # Phishphilter Capstone - Industry Targeted Phishing Filter
 ## Capstone Topic Ideas
 
-[Topic 1 - Targeted Phishing Analysis](https://github.com/echadbourne/CCC-140-Capstone/wiki/Topic-1-%E2%80%90-Targeted-Phishing-Analysis)
-
 This topic looks at phishing campaigns and methods targeting specific industries, and was our first choice.
-
-[Topic 2 - Industry Specific Risk Assessment](https://github.com/echadbourne/CCC-140-Capstone/wiki/Topic-2-%E2%80%90-Industry-Specific-Risk-Assessment)
+- [Topic 1 - Targeted Phishing Analysis](https://github.com/echadbourne/CCC-140-Capstone/wiki/Topic-1-%E2%80%90-Targeted-Phishing-Analysis)
 
 This topic also focuses on specific industries, but is on risk assessment rather than phishing campaigns.
+- [Topic 2 - Industry Specific Risk Assessment](https://github.com/echadbourne/CCC-140-Capstone/wiki/Topic-2-%E2%80%90-Industry-Specific-Risk-Assessment)
 
 ## Literature Review
 
