@@ -53,4 +53,4 @@ Our initial guidelines will be created here
 
 ## Chrome Extension
 
-Once we have a reliable filtering script to help identify phishing emails, we can convert it to a Google Chrome Extension for others to use
+Once we have a reliable filtering script to help identify phishing emails, we can convert it to a Google Chrome Extension for others to use. The extension will parse any emails present on the page and remove the local html code for those phishing emails from the page, essentially hiding or filtering it for the user.
