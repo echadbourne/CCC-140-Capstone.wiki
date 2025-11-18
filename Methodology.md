@@ -44,7 +44,7 @@ Information from these initial analysis can be used to start the framework of th
 
 ### Filtering Script
 
-We will build a python script to aid in the categorization and analysis of emails, to better identify phishing emails.
+We will build a python script to aid in the categorization and analysis of emails, to better identify phishing emails. The script will parse through the dataset csv files and take any entries that contain the phishing techniques and structure and sort them into new csv files for their specific industries. The script will then print a summary of the results from the filter.
 - [[PhishPhilter Documentation]]
 
 ### Conclusion of Pt 1
