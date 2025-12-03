@@ -52,5 +52,6 @@ We will build a python script to aid in the categorization and analysis of email
 Our initial guidelines will be created here
 
 ## Chrome Extension
+<img width="615" height="267" alt="Capstone drawio" src="https://github.com/user-attachments/assets/8a774289-3ae6-4fb6-afe0-08919c820348" />
 
 Once we have a reliable filtering script to help identify phishing emails, we can convert it to a Google Chrome Extension for others to use. The extension will parse any emails present on the page and remove the local html code for those phishing emails from the page, essentially hiding or filtering it for the user.
