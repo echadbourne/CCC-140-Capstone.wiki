@@ -20,8 +20,6 @@ Some industries we might focus on researching:
 
 Helpful Source: [2024 Phishing By Industry Benchmarking Report](https://formits.com/wp-content/uploads/2024/06/2024-Phishing-by-Industry-Benchmarking-Report-EN_US.pdf)
 
-<img width="2844" height="2204" alt="image" src="https://github.com/user-attachments/assets/5edaaad1-29e6-468a-a418-8db1b22b7a5e" />
-
 ## Setup
 
 Tools installed on the Kali Linux VM
