@@ -33,6 +33,15 @@ Datasets Acquired:
 - CEAS_08 - From the CEAS 2008 Challenge Lab Evaluation Corpus
 - Nazario - "Balanced dataset from different sources," less useful for phishing, early 2000s
 
+| Dataset | Industry | Description
+| --- | --- | --- |
+| Enron | a | n/a |
+| Ling | a | n/a |
+| SpamAssassin | a | n/a |
+| CEAS_08 | a | n/a |
+| Nazario | a | n/a |
+
+
 Datasets from: [kaggle.com](https://www.kaggle.com/datasets/naserabdullahalam/phishing-email-dataset)
 
 ### Initial Analysis
