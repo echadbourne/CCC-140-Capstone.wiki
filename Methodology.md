@@ -35,7 +35,7 @@ Datasets Acquired:
 
 | Dataset | Industry | Description
 | --- | --- | --- |
-| Enron | a | n/a |
+| Enron | Energy | n/a |
 | Ling | a | n/a |
 | SpamAssassin | a | n/a |
 | CEAS_08 | a | n/a |
