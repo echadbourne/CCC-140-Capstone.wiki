@@ -37,11 +37,11 @@ Datasets Acquired:
 
 | Dataset | Industry | Description
 | --- | --- | --- |
-| Enron | Energy | n/a |
-| Ling | a | n/a |
-| SpamAssassin | a | n/a |
-| CEAS_08 | a | n/a |
-| Nazario | a | n/a |
+| Enron | Emails from the energy Company Enron (2005) |
+| Ling | n/a |
+| SpamAssassin| n/a |
+| CEAS_08 | n/a |
+| Nazario | n/a |
 
 
 Datasets from: [kaggle.com](https://www.kaggle.com/datasets/naserabdullahalam/phishing-email-dataset)
