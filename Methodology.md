@@ -17,7 +17,7 @@ Some industries we might focus on researching:
  - Healthcare
  - Finance and Insurance
  - Manufacturing
- - Education - Can use data from Champlain
+ - Education
 
 Helpful Source: [2024 Phishing By Industry Benchmarking Report](https://formits.com/wp-content/uploads/2024/06/2024-Phishing-by-Industry-Benchmarking-Report-EN_US.pdf)
 
