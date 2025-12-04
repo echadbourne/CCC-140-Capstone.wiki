@@ -33,8 +33,8 @@ Datasets Acquired:
 - CEAS_08 - From the CEAS 2008 Challenge Lab Evaluation Corpus
 - Nazario - "Balanced dataset from different sources," less useful for phishing, early 2000s
 
-| Dataset | Industry | Description
-| --- | --- | --- |
+| Dataset | Description
+| --- | --- |
 | Enron | Emails from the energy company Enron (2005) |
 | Ling | n/a |
 | SpamAssassin| Spam Email dataset developed by the Apache Software Foundation from 2002 to 2006 |
