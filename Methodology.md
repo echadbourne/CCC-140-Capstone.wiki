@@ -41,7 +41,7 @@ Datasets Acquired:
 
 
 Datasets from: 
-* [kaggle.com](https://www.kaggle.com/datasets/naserabdullahalam/phishing-email-dataset)
+* [Phishing Email Dataset (Kaggle.com)](https://www.kaggle.com/datasets/naserabdullahalam/phishing-email-dataset)
 * [Assessment of Social Engineering Vulnerabilities in Tanzanian Higher Learning Institutions](https://ieee-dataport.org/documents/assessment-social-engineering-vulnerabilities-tanzanian-higher-learning-institutions)
 
 ### Initial Analysis
