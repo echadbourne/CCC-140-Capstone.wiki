@@ -9,6 +9,7 @@ Below are the tools we may use:
 #### Email Analysis:
  - [EML Analyzer](https://eml-analyzer.herokuapp.com/#/): Free tool used for .EML file inspection and extraction, can be used both online and in command line
  - [ThePhish](https://github.com/emalderson/ThePhish): Free python tool which automates the analysis of phishing emails
+ - [Strings](https://learn.microsoft.com/en-us/sysinternals/downloads/strings): Microsoft Sysinternal tool which searches files for specific strings
 
 ### Industries
 
@@ -24,7 +25,7 @@ Helpful Source: [2024 Phishing By Industry Benchmarking Report](https://formits.
 
 ## Setup
 
-Tools installed on the Kali Linux VM
+Tools installed on the Kali Linux VM:
 - ThePhish
 - EML Analyzer
 
