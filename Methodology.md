@@ -29,18 +29,16 @@ Tools installed on the Kali Linux VM
 - EML Analyzer
 
 Datasets Acquired:
-- Enron - Banking, from 2005
 - Ling - Linguist List Online, early 2000s
-- SpamAssasin - Developed by the Apache Software Foundation from 2002 to 2006
 - CEAS_08 - From the CEAS 2008 Challenge Lab Evaluation Corpus
 - Nazario - "Balanced dataset from different sources," less useful for phishing, early 2000s
 
 | Dataset | Industry | Description
 | --- | --- | --- |
-| Enron | Emails from the energy Company Enron (2005) |
+| Enron | Emails from the energy company Enron (2005) |
 | Ling | n/a |
-| SpamAssassin| n/a |
-| CEAS_08 | n/a |
+| SpamAssassin| Spam Email dataset developed by the Apache Software Foundation from 2002 to 2006 |
+| CEAS_08 | Spam Email dataset develop for Conference on Email and Anti-Spam (2008) |
 | Nazario | n/a |
 
 
