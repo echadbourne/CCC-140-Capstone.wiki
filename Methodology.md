@@ -39,12 +39,16 @@ Datasets Acquired:
 | Nazario | Compilation of spam and phishing emails, primarily spam emails  |
 | Tanzania | Dataset from a comprehensive study of social engineering vulnerabilities within Tanzanian universities (2024) | 
 | Phishing Attack | Dataset created for LLM training, consists of a small and large dataset (2025)| 
+| PhishOFE | Dataset consisting of Phishing URLs, with features labelled (2025) |
+| StealthPhisher | Consists of legitimate and phishing URLs using the most recent phishing tactics (2025) |
 
 
 Datasets from: 
 * [Phishing Email Dataset (Kaggle.com)](https://www.kaggle.com/datasets/naserabdullahalam/phishing-email-dataset)
 * [Assessment of Social Engineering Vulnerabilities in Tanzanian Higher Learning Institutions](https://ieee-dataport.org/documents/assessment-social-engineering-vulnerabilities-tanzanian-higher-learning-institutions)
 * [Phishing Attack Dataset](https://ieee-dataport.org/documents/phishing-attack-dataset)
+* [PhishOFE Dataset - A Phishing URL Dataset](https://ieee-dataport.org/documents/phishofe-dataset-phishing-url-dataset)
+* [StealthPhisher Phishing Attack Dataset](https://ieee-dataport.org/documents/stealthphisher-phishing-attack-dataset)
 
 ### Initial Analysis
 
