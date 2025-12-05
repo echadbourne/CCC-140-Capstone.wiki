@@ -21,7 +21,7 @@ Some industries we might focus on researching:
 
 Helpful Source: [2024 Phishing By Industry Benchmarking Report](https://formits.com/wp-content/uploads/2024/06/2024-Phishing-by-Industry-Benchmarking-Report-EN_US.pdf)
 
-<img width="671" height="531" alt="NetworkDiagram drawio" src="https://github.com/user-attachments/assets/96d39e05-0fcc-44f8-9aec-1a29b35e35d8" />
+<img width="671" height="531" alt="NetworkDiagram" src="https://github.com/user-attachments/assets/55c9bd0c-ce21-4baa-8170-9ee8771d2813" />
 
 
 ## Setup
