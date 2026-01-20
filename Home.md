@@ -47,3 +47,5 @@ We also tool the time to build up some other resources for ourselves, such as ge
 - [[Project Report 3]] 10/26/25
 - [[Project Report 4]] 11/2/25
   - After this progress report we changed scope
+
+Progress can be followed on our kanban board: https://trello.com/invite/b/69700993fe421795ada1fc9f/ATTI51e0fc3ce49411d9e0ef70bf7acb0638987524A9/phishphilter-capstone
