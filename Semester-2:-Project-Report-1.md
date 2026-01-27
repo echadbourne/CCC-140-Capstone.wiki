@@ -23,3 +23,18 @@ Here is what we did: Here is why: Here are the details: -> 1.5pts
 ## Progress on the filtering function
 
 ## Research on creating a Chrome Extension
+
+We also did some research on creating a Chrome Extension, since this knowledge will be later down the line and two people editing the same file is difficult. This involved reading through some of Google's documentation on extensions [here](https://developer.chrome.com/docs/extensions/get-started/) and going through some of the tutorials.
+
+We have decided to work on a Chrome Extension because it's the easiest and most useful final product of our filtering script. The intention is for the extension to identify potential phishing emails based on a known wordbank of malicious words used in targeted campaigns, and either label and organize them into a separate folder for the user to review, or pop up a message explaining why an email has been flagged when a user opens it. 
+
+An important aspect of developing any extension is knowledge on how to load an unpacked extension, which is something that runs locally on the machine and is not in the Chrome Webstore. To do this you do the following:
+- Go to the extensions page `chrome://extensions`
+- Enable Developer Mode
+- Select "Load Unpacked" and select the directory the extension is located in
+
+<img width="1510" height="427" alt="Screenshot 2026-01-27 at 5 33 44 PM" src="https://github.com/user-attachments/assets/fcc7bc8c-8423-489d-9121-bc91c763b0d0" />
+
+This is one of the extensions from a different Chrome Extension tutorial, but it shows us the basic structure of an Extension, which will have a `manifest.json` to identify files used in the extension, like images and scripts, as well as version information and websites the extension will automatically be active on. Here is the file structure and the manifest.json for the "Reading time" extension:
+
+<img width="1036" height="530" alt="Screenshot 2026-01-27 at 5 36 50 PM" src="https://github.com/user-attachments/assets/59b857f1-c1ee-489c-91ce-64593486efe9" />
