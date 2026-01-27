@@ -38,3 +38,5 @@ An important aspect of developing any extension is knowledge on how to load an u
 This is one of the extensions from a different Chrome Extension tutorial, but it shows us the basic structure of an Extension, which will have a `manifest.json` to identify files used in the extension, like images and scripts, as well as version information and websites the extension will automatically be active on. Here is the file structure and the manifest.json for the "Reading time" extension:
 
 <img width="1036" height="530" alt="Screenshot 2026-01-27 at 5 36 50 PM" src="https://github.com/user-attachments/assets/59b857f1-c1ee-489c-91ce-64593486efe9" />
+
+Here is the tutorial we used for the Reading Time extension: https://developer.chrome.com/docs/extensions/get-started/tutorial/scripts-on-every-tab
