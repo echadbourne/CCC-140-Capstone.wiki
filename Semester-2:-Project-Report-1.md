@@ -43,4 +43,4 @@ Here is the tutorial we used for the Reading Time extension: https://developer.c
 
 Other research done was a preliminary look at using APIs in extensions, the full list of which can be found here: https://developer.chrome.com/docs/extensions/reference/api
 
-We will be continuing to research development of extensions for later use with the filtering script, since this can be easily adapted.
+We will be continuing to research development of extensions in conjunction with development of the filtering script.
