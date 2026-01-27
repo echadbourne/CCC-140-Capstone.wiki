@@ -43,7 +43,7 @@ Here is the tutorial we used for the Reading Time extension: https://developer.c
 
 Other research done was a preliminary look at using APIs in extensions, the full list of which can be found here: https://developer.chrome.com/docs/extensions/reference/api
 
-[One tutorial in particular](https://developer.chrome.com/docs/extensions/get-started/tutorial/scripts-activetab)introduced us to using our first API, which is the scripting API. In order to use this in an extension, you need to give the extension the permission to use the scripting API in the manifest, by adding this line:
+[One tutorial in particular](https://developer.chrome.com/docs/extensions/get-started/tutorial/scripts-activetab) introduced us to using our first API, which is the scripting API. In order to use this in an extension, you need to give the extension the permission to use the scripting API in the manifest, by adding this line:
 ```
     "permissions": ["scripting"],
 ```
