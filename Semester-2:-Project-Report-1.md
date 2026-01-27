@@ -21,3 +21,5 @@ Here is what we did: -> 0 to 0.5pts
 Here is what we did: Here is why: Here are the details: -> 1.5pts
 
 ## Progress on the filtering function
+
+## Research on creating a Chrome Extension
