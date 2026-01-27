@@ -40,3 +40,5 @@ This is one of the extensions from a different Chrome Extension tutorial, but it
 <img width="1036" height="530" alt="Screenshot 2026-01-27 at 5 36 50 PM" src="https://github.com/user-attachments/assets/59b857f1-c1ee-489c-91ce-64593486efe9" />
 
 Here is the tutorial we used for the Reading Time extension: https://developer.chrome.com/docs/extensions/get-started/tutorial/scripts-on-every-tab
+
+Other research done was a preliminary look at using APIs in extensions, the full list of which can be found here: https://developer.chrome.com/docs/extensions/reference/api
