@@ -43,4 +43,13 @@ Here is the tutorial we used for the Reading Time extension: https://developer.c
 
 Other research done was a preliminary look at using APIs in extensions, the full list of which can be found here: https://developer.chrome.com/docs/extensions/reference/api
 
+One tutorial in particular introduced us to using our first API, which is the scripting API. In order to use this in an extension, you need to give the extension the permission to use the scripting API in the manifest, by adding this line:
+```
+    "permissions": ["scripting"],
+```
+
+This will likely be very important in the implementation of our extension, since the filtering function is a python script that will need to be used on a particular webpage to work.
+
+Other important elements from this tutorial are using a service worker to monitor browser events in the background, and the "activeTab" permission, which restricts extension functionality to the user's active tab, protecting their other tabs.
+
 We will be continuing to research development of extensions in conjunction with development of the filtering script.
