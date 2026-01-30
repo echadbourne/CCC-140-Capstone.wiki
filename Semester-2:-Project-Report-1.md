@@ -59,6 +59,14 @@ The screenshot below shows the csv file for the dataframe created in Step 2 and 
 
 <img width="189" height="147" alt="image" src="https://github.com/user-attachments/assets/0d501635-0a61-48c0-9c4c-0a886794da4d" />
 
+### Step 5 - Parsing Multiple Word Banks
+
+The ``is_phish`` function serves as the primary function of the script, combining the previous functions to filter a given dataframe using multiple word banks, export the dataframes into csv files, and print the summary statistics. The script uses nested dictionaries to store the different word banks, which contain their names, a built-in counter for statistic purposes, and the word bank themselves. For each word bank in the dictionary of word banks, the ``is_phish`` function uses the ``check_chunk`` function to check the word bank against the dataframe argument. The word bank's counter is then given a value  equal to the number of entries in the filtered dataframe, before that new dataframe is exported to a CSV file. Currently there is an issue with this function as attempting to concatenate the dataframe multiple times in this fashion creates immense strain on the computer's resources, so we are researching a better method of performing the loop without consuming as many resources. 
+
+<img width="644" height="240" alt="image" src="https://github.com/user-attachments/assets/b0b5d801-3775-49a1-a98d-21bf8b7134a0" />
+
+
+
 
 ## Research on creating a Chrome Extension
 
