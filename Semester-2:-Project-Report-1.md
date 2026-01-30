@@ -23,12 +23,12 @@ Here is what we did: Here is why: Here are the details: -> 1.5pts
 ## Progress on the filtering function
 
 We have created a piece-by-piece methodology for creating the filtering function, which can be seen below:
-* PhishPhilter can read a given csv file
-* PhishPhilter can parse the csv file for entries containing a given word
-* PhishPhilter can separate these entries into a new dataframe
-* PhishPhilter can export this dataframe to a csv file
-* PhishPhilter can parse the csv file for entries containing words from multiple different wordbanks
-* PhishPhilter can obtain statistical data from the filter process and print it as a report on screen
+* 1. PhishPhilter can read a given csv file
+* 2. PhishPhilter can parse the csv file for entries containing a given word
+* 3. PhishPhilter can separate these entries into a new dataframe
+* 4. PhishPhilter can export this dataframe to a csv file
+* 5. hishPhilter can parse the csv file for entries containing words from multiple different wordbanks
+* 6. PhishPhilter can obtain statistical data from the filter process and print it as a report on screen
 
 ## Research on creating a Chrome Extension
 
