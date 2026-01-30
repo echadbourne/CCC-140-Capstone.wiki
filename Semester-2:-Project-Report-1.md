@@ -33,6 +33,9 @@ We have created a piece-by-piece methodology for creating the filtering function
 
 So far we have managed to complete steps one through four and are currently working on steps five and six. 
 
+### Step 1
+To allow the script to read data files, we are using the [Pandas](https://pandas.pydata.org/docs/index.html) library in python to turn these files into dataframes. 
+
 ## Research on creating a Chrome Extension
 
 We also did some research on creating a Chrome Extension, since this knowledge will be later down the line and two people editing the same file is difficult. This involved reading through some of Google's documentation on extensions [here](https://developer.chrome.com/docs/extensions/get-started/) and going through some of the tutorials.
