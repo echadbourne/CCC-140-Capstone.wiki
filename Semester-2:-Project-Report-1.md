@@ -40,7 +40,7 @@ To allow the script to read data files, we are using the [Pandas](https://pandas
 
 ### Step 2 & 3 - Parsing the Dataframe and Creating a New Filtered Dataframe
 
-We are using Pandas' [concat](https://pandas.pydata.org/docs/reference/api/pandas.concat.html) function to both parse the dataframe and also create a new dataframe with the given entries. The function combines each chunk of the given dataframe and checks a column for a given word. In the example shown below, the test datafile has a "Fruit" column, so it is checking that column for any words in a given word bank. In the future once the basic functionality of the script is completed, this will be changed to a more generalized search. The results of the parse will be stored in the ``in_chunk`` dataframe, which is returned by the function. 
+We are using Pandas' [concat](https://pandas.pydata.org/docs/reference/api/pandas.concat.html) function to both parse the dataframe and also create a new dataframe with the given entries. The ``check_chunk`` function combines each chunk of the given dataframe and checks a column for a given word. In the example shown below, the test datafile has a "Fruit" column, so it is checking that column for any words in a given word bank. In the future once the basic functionality of the script is completed, this will be changed to a more generalized search. The results of the parse will be stored in the ``in_chunk`` dataframe, which is returned by the function. 
 
 <img width="769" height="60" alt="image" src="https://github.com/user-attachments/assets/cd85f68c-2998-42ae-bec8-5011f05cb32d" />
 
