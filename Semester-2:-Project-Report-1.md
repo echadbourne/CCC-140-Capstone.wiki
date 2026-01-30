@@ -51,6 +51,12 @@ Printing the created dataframe will show the entries and also their row number f
 
 ### Step 4 - Exporting the Dataframe to a New File
 
+The ``export_phish`` function takes the given dataframe and uses its ``to_csv`` object function to export it to a csv file. User input is used to allow for customizable file names. In the future, input sanitation and more filetype support will be implemented. 
+
+<img width="574" height="85" alt="image" src="https://github.com/user-attachments/assets/98e43a99-fb02-465b-8049-4aa15d662d36" />
+
+The screenshot below shows the csv file for the dataframe created in Step 2 and 3. Currently the program creates the file in the working directory, however in the future we hope to implement a typical GUI "save file" function using the [tkinter](https://docs.python.org/3/library/tkinter.html) module or create a specific folder path for all exported files.
+
 <img width="189" height="147" alt="image" src="https://github.com/user-attachments/assets/0d501635-0a61-48c0-9c4c-0a886794da4d" />
 
 
