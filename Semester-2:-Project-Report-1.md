@@ -34,7 +34,9 @@ We have created a piece-by-piece methodology for creating the filtering function
 So far we have managed to complete steps one through four and are currently working on steps five and six. 
 
 ### Step 1
-To allow the script to read data files, we are using the [Pandas](https://pandas.pydata.org/docs/index.html) library in python to turn these files into dataframes. 
+To allow the script to read data files, we are using the [Pandas](https://pandas.pydata.org/docs/index.html) library in python to turn these files into dataframes, which are similar to spreadsheets. The ``get_file`` function takes a file as an argument and reads the file in chunks of 1,000 rows, turning it into a dataframe. This is to allow for smoother parsing for larger data files, such as the datasets we will use with tens of thousands of rows. The ``check_extension`` function is used to prevent non-csv files from being input.
+
+<img width="605" height="197" alt="image" src="https://github.com/user-attachments/assets/e3f6ee74-cdfe-4875-a69a-f06d27b76932" />
 
 ## Research on creating a Chrome Extension
 
