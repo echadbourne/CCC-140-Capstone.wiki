@@ -27,8 +27,11 @@ We have created a piece-by-piece methodology for creating the filtering function
 * 2: PhishPhilter can parse the csv file for entries containing a given word
 * 3: PhishPhilter can separate these entries into a new dataframe
 * 4: PhishPhilter can export this dataframe to a csv file
-* 5: hishPhilter can parse the csv file for entries containing words from multiple different wordbanks
+* 5: PhishPhilter can parse the csv file for entries containing words from multiple different wordbanks
 * 6: PhishPhilter can obtain statistical data from the filter process and print it as a report on screen
+* 7: PhishPhilter contains input controls, an interactive menu, and supports more filetypes
+
+So far we have managed to complete steps one through four and are currently working on steps five and six. 
 
 ## Research on creating a Chrome Extension
 
