@@ -22,6 +22,14 @@ Here is what we did: Here is why: Here are the details: -> 1.5pts
 
 ## Progress on the filtering function
 
+We have created a piece-by-piece methodology for creating the filtering function, which can be seen below:
+* PhishPhilter can read a given csv file
+* PhishPhilter can parse the csv file for entries containing a given word
+* PhishPhilter can separate these entries into a new dataframe
+* PhishPhilter can export this dataframe to a csv file
+* PhishPhilter can parse the csv file for entries containing words from multiple different wordbanks
+* PhishPhilter can obtain statistical data from the filter process and print it as a report on screen
+
 ## Research on creating a Chrome Extension
 
 We also did some research on creating a Chrome Extension, since this knowledge will be later down the line and two people editing the same file is difficult. This involved reading through some of Google's documentation on extensions [here](https://developer.chrome.com/docs/extensions/get-started/) and going through some of the tutorials.
