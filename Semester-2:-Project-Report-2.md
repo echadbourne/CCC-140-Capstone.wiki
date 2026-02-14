@@ -2,6 +2,10 @@
 
 []
 
+<img width="385" height="158" alt="image" src="https://github.com/user-attachments/assets/05a58e33-3339-4a6f-b052-6cc0224e251e" />
+
+
+
 ## Extension Stuff
 
 This cycle was spent working on getting the framework for our extension ready to go, so we can put in specific things later. This included creating the file structure of the extension, getting the `manifest.json` started, and thinking about applying the lessons learned from the Chrome Extension tutorials to our needs.
