@@ -2,8 +2,17 @@
 
 []
 
+Fixed the Concatenation issue
+
 <img width="385" height="158" alt="image" src="https://github.com/user-attachments/assets/05a58e33-3339-4a6f-b052-6cc0224e251e" />
 
+Initial Working of the Print Summary function
+
+<img width="324" height="143" alt="image" src="https://github.com/user-attachments/assets/814c042e-87d9-4b28-bd9e-519c947ff0e6" />
+
+Exported CSV Files
+
+<img width="652" height="222" alt="image" src="https://github.com/user-attachments/assets/1742ba45-f9f9-4ee8-bc67-7936bdd96368" />
 
 
 ## Extension Stuff
