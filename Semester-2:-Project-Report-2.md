@@ -1,18 +1,16 @@
 ## PhishPhilter
 
-[]
-
-Fixed the Concatenation issue
+This cycle's main focus was to troubleshoot an issue we had with trying to use the Pandas ``concat`` function multiple times on the same dataframe. Since the concatenation chunks the dataframe while searching for the necessary words, any further attempts to parse that dataframe would lead to chunking an already chunked dataframe, which consumes unreasonable amounts of memory. To solve this issue, the ```get_file``` function was moved into the main for loop of the ``is_phish`` function, which allows for the dataframe to be reread and reset each run through. As shown in the screenshot below, this change properly fixed the ``is_phish`` function, allowing it to parse the same dataframe against multiple word banks and export any hits found.
 
 <img width="385" height="158" alt="image" src="https://github.com/user-attachments/assets/05a58e33-3339-4a6f-b052-6cc0224e251e" />
 
-Initial Working of the Print Summary function
-
-<img width="324" height="143" alt="image" src="https://github.com/user-attachments/assets/814c042e-87d9-4b28-bd9e-519c947ff0e6" />
-
-Exported CSV Files
+The screenshot below shows the three CSV files created when the ``is_phish`` function was run. The files have been properly named after the string the user inputs during the function and also contains the filtered list of entries that corresponded with their word banks.
 
 <img width="652" height="222" alt="image" src="https://github.com/user-attachments/assets/1742ba45-f9f9-4ee8-bc67-7936bdd96368" />
+
+We have also begun working on the ``print_summary`` function, which will print a variety of statistical data and other information upon completion of the ``is_phish`` function. So far the function can print the numerical and statistical split of the number hits between the different word banks, as shown in the screenshot below, however in the future we would like to create a more well structured interface and provide more information regarding the results and word banks.
+
+<img width="324" height="143" alt="image" src="https://github.com/user-attachments/assets/814c042e-87d9-4b28-bd9e-519c947ff0e6" />
 
 
 ## Extension Stuff
