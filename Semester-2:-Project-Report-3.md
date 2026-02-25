@@ -33,5 +33,3 @@ To use it in the script, we just edited the `$password` field to point to the fi
 ```
 $password = Get-Content "C:\Users\champuser\Desktop\AppPassword.txt" | ConvertTo-SecureString
 ```
-
-<img width="787" height="373" alt="Screenshot 2026-02-25 at 5 28 16 PM" src="https://github.com/user-attachments/assets/7a8f2906-e227-4ecf-bca6-a7838309d67d" />
