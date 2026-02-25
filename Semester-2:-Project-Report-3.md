@@ -39,5 +39,7 @@ $password = Get-Content "C:\Users\champuser\Desktop\AppPassword.txt" | ConvertTo
 ```
 
 ## Current Issues
+
+These are issues with the email.ps1 script that we need to fix.
 - App password only works in plaintext, not encrypted
 - Script does not reliably display all emails
