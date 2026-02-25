@@ -17,7 +17,7 @@ Essentially, there are 3 main elements. The extension, written in Javascript, th
 
 Since we have the framework for the extension and the beginnings of the PhishPhilter script we spent most of our time working on the email.ps1 script, which is what runs the Pop3 server for getting the email for filtering. This meant getting the OpenPop dll, and setting up the credentials for the script to start the server when it runs, get the email, and export it to a readable format for PhishPhilter to use.
 
-[screenshot]
+<img width="690" height="385" alt="Screenshot 2026-02-25 at 5 42 17 PM" src="https://github.com/user-attachments/assets/be180b65-4ba0-4319-ab5c-02dbad9e5ccc" />
 
 Here is the beginning of the email.ps1 script, in this screenshot it defines the DLL that we are using to create the server, and defines credentials, a port, and SSL Settings. Then, all of these settings are used to create the authentication server, which we can then use to get the contents of the email.
 
