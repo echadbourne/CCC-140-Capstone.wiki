@@ -38,4 +38,6 @@ To use it in the script, we just edited the `$password` field to point to the fi
 $password = Get-Content "C:\Users\champuser\Desktop\AppPassword.txt" | ConvertTo-SecureString
 ```
 
-NOTE: Currently this method of storing the password is not working, so we are figuring out how to fix that
+## Current Issues
+- App password only works in plaintext, not encrypted
+- Script does not reliably display all emails
