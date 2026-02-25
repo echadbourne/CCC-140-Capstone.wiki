@@ -17,6 +17,12 @@ Essentially, there are 3 main elements. The extension, written in Javascript, th
 
 Since we have the framework for the extension and the beginnings of the PhishPhilter script we spent most of our time working on the email.ps1 script, which is what runs the Pop3 server for getting the email for filtering. This meant getting the OpenPop dll, and setting up the credentials for the script to start the server when it runs, get the email, and export it to a readable format for PhishPhilter to use.
 
+<img width="787" height="373" alt="Screenshot 2026-02-25 at 5 28 16 PM" src="https://github.com/user-attachments/assets/7a8f2906-e227-4ecf-bca6-a7838309d67d" />
+
+Here is the beginning of the email.ps1 script, in this screenshot it defines the DLL that we are using to create the server, and defines credentials, a port, and SSL Settings. Then, all of these settings are used to create the authentication server, which we can then use to get the contents of the email.
+
+### Encrypting the App Password
+
 For credentials we used an app password with a dummy google account. It is not safe to have the app password in plaintext, so to secure it we encrypted it to a file on the local computer:
 ```
 PS C:\Windows\system32> "[app password]" | ConvertTo-SecureString -AsPlainText -Force | ConvertFrom-SecureString | Out-File "C:\Users\champuser\Desktop\AppPassword.txt"
@@ -27,3 +33,5 @@ To use it in the script, we just edited the `$password` field to point to the fi
 ```
 $password = Get-Content "C:\Users\champuser\Desktop\AppPassword.txt" | ConvertTo-SecureString
 ```
+
+<img width="787" height="373" alt="Screenshot 2026-02-25 at 5 28 16 PM" src="https://github.com/user-attachments/assets/7a8f2906-e227-4ecf-bca6-a7838309d67d" />
