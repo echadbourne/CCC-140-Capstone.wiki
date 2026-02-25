@@ -13,4 +13,17 @@ The new workflow of the extension will now look like this:
 
 Essentially, there are 3 main elements. The extension, written in Javascript, the Powershell Script that runs Pop3 authentication server for getting the email, and the PhishPhilter sorter, which is written in Python. These 3 elements work together to get and scan the email for the user.
 
+## Email.ps1
 
+Since we have the framework for the extension and the beginnings of the PhishPhilter script we spent most of our time working on the email.ps1 script, which is what runs the Pop3 server for getting the email for filtering. This meant getting the OpenPop dll, and setting up the credentials for the script to start the server when it runs, get the email, and export it to a readable format for PhishPhilter to use.
+
+For credentials we used an app password with a dummy google account. It is not safe to have the app password in plaintext, so to secure it we encrypted it to a file on the local computer:
+```
+PS C:\Windows\system32> "[app password]" | ConvertTo-SecureString -AsPlainText -Force | ConvertFrom-SecureString | Out-File "C:\Users\champuser\Desktop\AppPassword.txt"
+```
+- This saves the app password as encrypted text on your host machine
+
+To use it in the script, we just edited the `$password` field to point to the file instead:
+```
+$password = Get-Content "C:\Users\champuser\Desktop\AppPassword.txt" | ConvertTo-SecureString
+```
