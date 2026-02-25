@@ -15,6 +15,8 @@ Essentially, there are 3 main elements. The extension, written in Javascript, th
 
 ## Email.ps1
 
+What we have of this script can be found here: [email.ps1](https://github.com/echadbourne/CCC-140-Capstone/blob/main/email.ps1)
+
 Since we have the framework for the extension and the beginnings of the PhishPhilter script we spent most of our time working on the email.ps1 script, which is what runs the Pop3 server for getting the email for filtering. This meant getting the OpenPop dll, and setting up the credentials for the script to start the server when it runs, get the email, and export it to a readable format for PhishPhilter to use.
 
 <img width="690" height="385" alt="Screenshot 2026-02-25 at 5 42 17 PM" src="https://github.com/user-attachments/assets/be180b65-4ba0-4319-ab5c-02dbad9e5ccc" />
