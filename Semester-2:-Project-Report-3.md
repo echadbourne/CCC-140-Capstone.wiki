@@ -21,6 +21,8 @@ Since we have the framework for the extension and the beginnings of the PhishPhi
 
 Here is the beginning of the email.ps1 script, in this screenshot it defines the DLL that we are using to create the server, and defines credentials, a port, and SSL Settings. Then, all of these settings are used to create the authentication server, which we can then use to get the contents of the email.
 
+The documentation we referenced for setting up the Pop3 server: https://deaksoftware.com.au/articles/using_pop3_in_powershell/
+
 ### Encrypting the App Password
 
 For credentials we used an app password with a dummy google account. It is not safe to have the app password in plaintext, so to secure it we encrypted it to a file on the local computer:
