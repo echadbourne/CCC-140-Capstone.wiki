@@ -8,7 +8,3 @@ Dependancies required for PhishPhilter:
 ## Python
 
 `pip install pandas`
-
-`pip install os`
-
-`pip install sys`
