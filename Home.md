@@ -37,7 +37,6 @@ We also tool the time to build up some other resources for ourselves, such as ge
 
 - [[Social Engineering Methods]]
 - [[Tools Installation]]
-- [[Dependencies]]
 
 > Originally there were more tools, but we removed the documentation for the tools we are no longer using
 
@@ -54,3 +53,9 @@ We also tool the time to build up some other resources for ourselves, such as ge
  - [[Semester 2: Project Report 1]] 01/30/26
 - [[Semester 2: Project Report 2]]  02/16/26
 - [[Semester 2: Project Report 3]]  03/01/26
+
+## End User Information
+
+In this section are instructions for installation and use of PhishPhilter
+- [[Dependencies]] - These are the versions and software needed to make PhishPhilter work
+- [Loading an Unpacked Extension](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#load-unpacked) - How to load an unpacked extension into Google Chrome
