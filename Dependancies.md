@@ -4,3 +4,11 @@ Dependancies required for PhishPhilter:
    - pandas
    - os
    - sys
+
+## Python
+
+`pip install pandas`
+
+`pip install os`
+
+`pip install sys`
