@@ -1,4 +1,4 @@
-Dependancies required for PhishPhilter:
+Dependencies required for PhishPhilter:
 - Powershell version 7+
 - Python 3.14 +
    - pip - included in python
