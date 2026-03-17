@@ -37,7 +37,7 @@ We also tool the time to build up some other resources for ourselves, such as ge
 
 - [[Social Engineering Methods]]
 - [[Tools Installation]]
-- [[PhishPhilter Documentation]]
+- [[Dependencies]]
 
 > Originally there were more tools, but we removed the documentation for the tools we are no longer using
 
