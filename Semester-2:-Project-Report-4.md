@@ -20,3 +20,14 @@ Our original approach was to use Google OAuth so users could just sign into thei
 Our next approach was the Hybrid Database, which involves storing information in a Browser Database using Node.js. Unfortunately, Node.js can only be used when the browser is closed, meaning it was not viable to be used in an extension that requires the browser to be open.
 
 Finally, we decided to use the Local Database approach. This requires more research, but we think we will be able to implement this the easiest, and have it running locally on the user's computer, eliminating any authentication and confidentiality concerns with web-hosted information.
+
+> Research and implementation of the Local Database approach is ongoing during this development cycle.
+
+## Updated Milestones
+
+Because we didn't foresee this issue, we needed to re-structure the milestones for the completion of the project. Our new milestones are as follows:
+
+1. Weeks 11-12: Extension is able to initiate and receive information from Desktop Module via chosen method
+2. Week 13: Wordbanks of phishing terms, Testing, QoL changes
+
+We also have decided to use the term *Desktop Module* for the "functional" parts of the extension - this includes the Email.ps1 Powershell script, the Pop3 server for the emails, and the PhishPhilter Python program. This is accompanied by the *Extension Module* which is the chrome extension portion, and the *Database* which facilitates communication between the two.
