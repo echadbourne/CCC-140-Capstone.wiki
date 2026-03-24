@@ -1,7 +1,10 @@
 ## Resolved Issues
+
 * Encrypted Password File works
 * Powershell successfully calls Python Script
-* User Friendly 
+* User Friendly - Added dependencies list and started on tutorial for installing and using the extension
+   * This will be improved upon if time allows
+
 ## Completing the Loop
 
 Our challenge this cycle is connecting the extension part of this project to the functional parts - the Desktop Module, AKA the Powershell Script (and POP3), and the Python Program. The challenge here is that browser extensions do not have the authority to access or run in parts of the operating system, meaning getting information to and from it is difficult. To address this, we've had to explore a few options on getting information to a place that the extension can access.
