@@ -1,1 +1,16 @@
-[]
+## Completing the Loop
+
+Our challenge this cycle is connecting the extension part of this project to the functional parts - the Desktop Module, AKA the Powershell Script (and POP3), and the Python Program. The challenge here is that browser extensions do not have the authority to access or run in parts of the operating system, meaning getting information to and from it is difficult. To address this, we've had to explore a few options on getting information to a place that the extension can access.
+
+Some potential solutions are as follows:
+
+> Note: Viability is a measure of if it is possible to do this option or not, rather than if it is a good idea or the best option
+
+| Viability| Name | Description | Pros | Cons |
+| --- | ---| --- | --- | --- |
+| x | Google Auth | Have users sign in with their Google Account and store email information in a sheet in their Google Drive | Secured to the user's account, simple authentication | Uses Google API, which we cannot use as we are not an enterprise |
+| ? | Dropbox | Stores user data in dropbox via an application account | Simple | Not very secure, easily compromised |
+| ? | Website | Stores user data in an html file on the host machine, extension scrapes page for information | Relatively easy | Not secured, requires the user to install an entire web server on their machine, information is still available on the internet in some way |
+| ? | Database | Online SQL or NoSQL Database that stores user information | Easy authentication | More complicated and expensive to host, since it would need to be available via a domain, and potential security issues if credentials were compromised since it would be storing multiple user's data |
+| x | Hybrid Database | LevelDB Encrypted Browser Database stored in Dropbox (uses Node.js to add data via Powershell script) | Easy authentication, easy to build into a script, encrypted | Browser databases cannot be edited by Node.js while the browser is open, meaning this option is not viable for an extension which would initiate the script containing Node.js |
+| ✓ | Local Database | A local database run on the host machine that stores user email data and is accessible via localhost:port | Authentication isn't an issue since it's local (but is an option), can be run while chrome is open | Requires setting up a database on the host device |
