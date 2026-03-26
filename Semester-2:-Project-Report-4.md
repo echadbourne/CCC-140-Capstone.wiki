@@ -38,3 +38,19 @@ Because we didn't foresee this issue, we needed to re-structure the milestones f
 2. Week 13: Wordbanks of phishing terms, Testing, QoL changes
 
 We also have decided to use the term *Desktop Module* for the "functional" parts of the extension - this includes the Email.ps1 Powershell script, the Pop3 server for the emails, and the PhishPhilter Python program. This is accompanied by the *Extension Module* which is the chrome extension portion, and the *Database* which facilitates communication between the two.
+
+## Installing CouchDB
+
+With our new inclusion of a local database, we decided to install CouchDB on our test system. We chose this Database because it seems very simple and barebones, which is what we want for this extension. We don't need to store huge amounts of data from different sources, just locally store hits from the Desktop Module on the host machine.
+
+To begin with, I downloaded the installation MSI for windows from the [CouchDB website](https://couchdb.apache.org/#download), and changed the installation path to have no spaces, in this case to `C:\CouchDB\` as the tutorial suggests.
+
+Installation tutorial: https://docs.couchdb.org/en/stable/install/windows.html
+
+<img width="436" height="342" alt="image" src="https://github.com/user-attachments/assets/2e6cbd0f-d404-4e6e-ac8e-ee5772383dfc" />
+
+The installation wizard had me set an admin username and password so I did so, then once finished, I navigated to http://127.0.0.1:5984/_utils/# and logged in with the previously created username and password. We are now ready to create a database!
+
+<img width="884" height="558" alt="image" src="https://github.com/user-attachments/assets/67ff6c6a-bbbd-4573-a095-4e3f4bb6f5a8" />
+
+
