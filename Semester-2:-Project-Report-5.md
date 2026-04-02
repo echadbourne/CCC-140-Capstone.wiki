@@ -1,0 +1,87 @@
+This cycle has been primarily spent installing and configuring CouchDB, editing the Python program to use the database, and working on the extension. CouchDB installation information can be found in the previous Project Report.
+
+## PhishPhilter Changes
+
+[]
+
+## Extension Progress
+
+We decided that the easiest way to make the extension function for the user was to have it toggle on and off, and highlight entries in the user's inbox that match hits for spam in red. Eventually the hits will be determined via comparing the inbox to the database (hosted locally), but for now the primary focus was to get the javascript working enough to do anything at all.
+
+Our `manifest.json` was edited to be the following:
+```
+{
+    "name": "PhishPhilter",
+    "description": "Filtering script to detect malicious emails",
+    "version": "1.0",
+    "manifest_version": 3,
+    "permissions": ["storage", "scripting","activeTab"],
+    "action": {},
+    "background": {
+        "service_worker": "scripts/background.js"
+    }
+}
+```
+- The main things that needed changing were the permissions, action, and background
+    - The permissions allow the extension to interact with the active tab in the browser, run scripts, and access storage
+    - The empty action section allows the script to later use the "onClicked" functionality, so when the user clicks the extension icon, the extension does something
+   - The background section specifies our background service worker script, which is the part that will compare the inbox to the database of hits, and apply a css stylesheet to highlight specific entries
+
+Next we needed to have functionality in the `background.js` service worker script.
+```
+chrome.runtime.onInstalled.addListener(() => {
+  chrome.action.setBadgeText({
+    text: "OFF",
+  });
+});
+```
+- This section of code initializes the extension when it is installed, and sets its default state to off
+
+```
+const gmail = 'https://mail.google.com/';
+```
+- This is a variable that contains the domain on which we want the extension to be active. This means it cannot affect any other webpages
+
+```
+chrome.action.onClicked.addListener(async (tab) => {
+  if (tab.url.startsWith(gmail)) {
+    // Retrieve the action badge to check if the extension is 'ON' or 'OFF'
+    const prevState = await chrome.action.getBadgeText({ tabId: tab.id });
+    // Next state will always be the opposite
+    const nextState = prevState === 'ON' ? 'OFF' : 'ON';
+
+    // Set the action badge to the next state
+    await chrome.action.setBadgeText({
+      tabId: tab.id,
+      text: nextState,
+    });
+
+    if (nextState === "ON") {
+      // Insert the CSS file when the user turns the extension on
+      await chrome.scripting.insertCSS({
+        files: ["highlight.css"],
+        target: { tabId: tab.id },
+      });
+    } else if (nextState === "OFF") {
+      // Remove the CSS file when the user turns the extension off
+      await chrome.scripting.removeCSS({
+        files: ["highlight.css"],
+        target: { tabId: tab.id },
+      });
+    }
+  }
+});
+```
+- This is the main code block of the script. The "onClicked" action is specified, and the first section of code will change the text on the extension icon to on/off depending on what the previous state was
+- Then, when the extension is turned "on," a css stylesheet will be applied, and when it is turned off, the stylesheet will be removed
+
+This is what the css stylesheet looks like. It is very bare right now, but all we need it to do is change the background of a row to red.
+```
+tr.zA\ zE {
+  background-color: #db5d5d;
+}
+```
+
+Currently, all the script does is highlight the first `tr` in the html of the inbox, which happens to be the search bar. Currently our efforts are focused on identifying how we can single out specific rows based on email subject, and how to apply the stylesheet directly to those rows.
+
+<img width="981" height="75" alt="Screenshot 2026-04-02 at 11 56 12 AM" src="https://github.com/user-attachments/assets/5008f433-aa8d-462e-8a15-d1dc84eb2787" />
