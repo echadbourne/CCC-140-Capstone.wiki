@@ -1,4 +1,6 @@
-This cycle has been primarily spent installing and configuring CouchDB, editing the Python program to use the database, and working on the extension. CouchDB installation information can be found in the previous Project Report.
+This cycle has been primarily spent installing and configuring CouchDB, editing the Python program to use the database, and working on the extension. CouchDB installation information can be found in the previous Project Report. The diagram of the extension has been updated to include the database:
+
+<img width="631" height="471" alt="PhishPhilterFlow" src="https://github.com/user-attachments/assets/7c67b35f-7321-4a9c-961e-7b34095c6744" />
 
 ## PhishPhilter Changes
 
