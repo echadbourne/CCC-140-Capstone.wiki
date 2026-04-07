@@ -84,6 +84,8 @@ tr.zA\ zE {
 }
 ```
 
+> NOTE: The CSS Stylesheet part of this project has been removed, as it was unnecessary for the functionality that we were looking for
+
 Currently, all the script does is highlight the first `tr` in the html of the inbox, which happens to be the search bar. Currently our efforts are focused on identifying how we can single out specific rows based on email subject, and how to apply the stylesheet directly to those rows.
 
 <img width="981" height="75" alt="Screenshot 2026-04-02 at 11 56 12 AM" src="https://github.com/user-attachments/assets/5008f433-aa8d-462e-8a15-d1dc84eb2787" />
