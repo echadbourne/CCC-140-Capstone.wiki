@@ -8,6 +8,10 @@ This cycle has been primarily spent installing and configuring CouchDB, editing 
 
 ## Extension Progress
 
+### Original Method
+
+> We later moved away from this method due to complications with using a background service worker to do the highlighting. We are now using a content script, scroll to "Content Script" to learn more.
+
 We decided that the easiest way to make the extension function for the user was to have it toggle on and off, and highlight entries in the user's inbox that match hits for spam in red. Eventually the hits will be determined via comparing the inbox to the database (hosted locally), but for now the primary focus was to get the javascript working enough to do anything at all.
 
 Our `manifest.json` was edited to be the following:
@@ -89,3 +93,7 @@ tr.zA\ zE {
 Currently, all the script does is highlight the first `tr` in the html of the inbox, which happens to be the search bar. Currently our efforts are focused on identifying how we can single out specific rows based on email subject, and how to apply the stylesheet directly to those rows.
 
 <img width="981" height="75" alt="Screenshot 2026-04-02 at 11 56 12 AM" src="https://github.com/user-attachments/assets/5008f433-aa8d-462e-8a15-d1dc84eb2787" />
+
+## Content Script
+
+After discovering that the previous method of highlighting was both complicated and not going to work due to when the script needs to get information, we changed the extension to use a content script that adds a button that highlights the suspicious emails.
