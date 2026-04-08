@@ -97,3 +97,5 @@ Currently, all the script does is highlight the first `tr` in the html of the in
 ## Content Script
 
 After discovering that the previous method of highlighting was both complicated and not going to work due to when the script needs to get information, we changed the extension to use a content script that adds a button that highlights the suspicious emails.
+
+We eliminated the stylesheet completely, and are using `[element].style.backgroundColor = "red";` to change the color of the element on the page. This is initiated by a button, which is on the top of the page. We'd like to turn this into a toggle-able popup.
