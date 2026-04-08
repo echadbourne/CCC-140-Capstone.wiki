@@ -10,7 +10,7 @@ This cycle has been primarily spent installing and configuring CouchDB, editing 
 
 ### Original Method
 
-> We later moved away from this method due to complications with using a background service worker to do the highlighting. We are now using a content script, scroll to "Content Script" to learn more.
+> We later moved away from this method due to complications with using a background service worker to do the highlighting. We are now using a content script, scroll to [Content Script](https://github.com/echadbourne/CCC-140-Capstone/wiki/Semester-2:-Project-Report-5#content-script) to learn more.
 
 We decided that the easiest way to make the extension function for the user was to have it toggle on and off, and highlight entries in the user's inbox that match hits for spam in red. Eventually the hits will be determined via comparing the inbox to the database (hosted locally), but for now the primary focus was to get the javascript working enough to do anything at all.
 
