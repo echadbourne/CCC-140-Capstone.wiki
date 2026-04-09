@@ -99,3 +99,22 @@ Currently, all the script does is highlight the first `tr` in the html of the in
 After discovering that the previous method of highlighting was both complicated and not going to work due to when the script needs to get information, we changed the extension to use a content script that adds a button that highlights the suspicious emails.
 
 We eliminated the stylesheet completely, and are using `[element].style.backgroundColor = "red";` to change the color of the element on the page. This is initiated by a button, which is on the top of the page. We'd like to turn this into a toggle-able popup.
+
+The contents of the content script can be found below. This adds a button at the top of the page, which highlights email elements based on a filter, in this case "IT"
+```
+const button = document.createElement('button')
+button.innerText = 'Highlight Suspicious Emails'
+button.id = 'mainButton'
+button.addEventListener('click', () => {
+  var emailRow = Array.from(document.querySelectorAll(".zA.yO"));
+  var subject = Array.from(document.querySelectorAll(".bog"));
+  for(i=0; i<emailRow.length; i++) {
+    if(subject[i].innerText.includes("IT")) {
+      emailRow[i].style.backgroundColor = "red";
+    }
+  }
+
+})
+
+document.body.appendChild(button);
+```
