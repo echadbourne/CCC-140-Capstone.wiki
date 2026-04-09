@@ -118,3 +118,4 @@ button.addEventListener('click', () => {
 
 document.body.appendChild(button);
 ```
+- The script filters the emails by subject (the ".bog" element) and then highlights the entire cell when the subject matches the filter. Currently it filters to *contain* something, but later on when the extension is pulling subjects from the database, it will be matching exactly.
