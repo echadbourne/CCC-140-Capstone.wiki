@@ -4,7 +4,18 @@ This cycle has been primarily spent installing and configuring CouchDB, editing 
 
 ## PhishPhilter Changes
 
-[]
+With PhishPhilter's main functionalities having been compeleted, all that remains is to implement a connection to the local CouchDB database and quality of life changes. 
+
+### CouchDB connection (``export_phish_db``)
+
+```
+def export_phish_db(df):
+    result = df.to_json()
+    response = requests.post("http://localhost:5984/PhishPhilterDB", json=result)
+    print(response.json())
+```
+
+### Workbank and Label Storage & Modification
 
 ## Extension Progress
 
