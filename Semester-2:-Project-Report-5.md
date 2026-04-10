@@ -7,7 +7,7 @@ This cycle has been primarily spent installing and configuring CouchDB, editing 
 With PhishPhilter's main functionalities having been compeleted, all that remains is to implement a connection to the local CouchDB database and quality of life changes. 
 
 ### CouchDB connection (``export_phish_db``)
-The ``export_phish_db`` function is used to take the output of the ``is_phish`` function, convert it to json formatting, and then send the json to the CouchDB database using REST API.
+The ``export_phish_db`` function is used to take the output of the ``is_phish`` function, convert it to json formatting, and then send the json to the CouchDB database using REST API. ****Still needs to be tested as of 4/10/26****
 
 ```
 def export_phish_db(df):
