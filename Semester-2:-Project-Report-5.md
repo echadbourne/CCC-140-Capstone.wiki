@@ -17,7 +17,20 @@ def export_phish_db(df):
 ```
 
 ### Workbank and Label Storage & Modification
+The first quality of life change done to the PhishPhilter script is to store the wordbank and label dictionaries in outside json files. This allows for more customization of these dictionaries, with users being able to manually edit the files or use the builtin ``import_wordbank`` function to turn a text file of words into a wordbank.
 
+The ``import_wordbank`` function takes a .txt file and acquires all the words that are separated with a common within the file. It then creates a new dictionary within the wordbanks dictionary to hold the words for the new wordbank. Finally it exports the wordbank to the json file to permanently add it.
+```
+def import_wordbank(file_path):
+    if check_extention(file_path, '.txt'):
+        with open(file_path, 'r') as file:
+            for line in file:
+                words = line.strip().split(',')
+        for word in words:
+            wordbanks[file_path] = {"name": file_path, "counter": 0, "words": words}
+        export_wordbank_json()
+``` 
+The import and export functions for the word bank and label json files use the [json](https://docs.python.org/3/library/json.html) library to dump or load the given files. 
 ## Extension Progress
 
 ### Original Method
