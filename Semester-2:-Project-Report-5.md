@@ -26,7 +26,8 @@ The first quality of life change done to the PhishPhilter script is to store the
 The ``import_wordbank`` function takes a .txt file and acquires all the words that are separated with a common within the file. It then creates a new dictionary within the wordbanks dictionary to hold the words for the new wordbank. Finally it exports the wordbank to the json file to permanently add it.
 ```
 def import_wordbank(file_path):
-    if check_extention(file_path, '.txt'):
+  global wordbanks
+  if check_extention(file_path, '.txt'):
         with open(file_path, 'r') as file:
             for line in file:
                 words = line.strip().split(',')
