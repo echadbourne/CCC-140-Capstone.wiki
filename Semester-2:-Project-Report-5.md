@@ -7,7 +7,7 @@ This cycle has been primarily spent installing and configuring CouchDB, editing 
 With PhishPhilter's main functionalities having been compeleted, all that remains is to implement a connection to the local CouchDB database and quality of life changes. 
 
 ### CouchDB connection (``export_phish_db``)
-The ``export_phish_db`` function is used to take the output of the ``is_phish`` function, convert it to json formatting, and then send the json to the CouchDB database using REST API. 
+The ``export_phish_db`` function is used to take the output of the ``is_phish`` function, remove any duplicates from the dataframe, convert it to UTF-8 json formatting, and then send the json to the CouchDB database using REST API. 
 
 ```
 def export_phish_db(df):
@@ -16,6 +16,9 @@ def export_phish_db(df):
     response = requests.post("http://phish:philter@localhost:5984/PhishPhilterDB", data=result.encode('utf-8'), headers={'Content-Type': 'application/json'})
     print(response.json())
 ```
+Below is a screenshot of a test email that was sent to the database:
+
+<img width="462" height="351" alt="image" src="https://github.com/user-attachments/assets/fa79abc8-2e7e-4a2f-b729-0fc6157566dd" />
 
 ### Workbank and Label Storage & Modification
 The first quality of life change done to the PhishPhilter script is to store the wordbank and label dictionaries in outside json files. This allows for more customization of these dictionaries, with users being able to manually edit the files or use the builtin ``import_wordbank`` function to turn a text file of words into a wordbank.
