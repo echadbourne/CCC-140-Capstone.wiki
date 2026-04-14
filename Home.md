@@ -47,7 +47,7 @@ We also tool the time to build up some other resources for ourselves, such as ge
 - [[Semester 1: Project Report 2]] 10/19/25
 - [[Semester 1: Project Report 3]] 10/26/25
 - [[Semester 1: Project Report 4]] 11/2/25
-  - After this progress report we changed scope
+  - **After this progress report we changed scope**
 
 ### Semester 2
 - [[Semester 2: Project Report 1]] 01/30/26
