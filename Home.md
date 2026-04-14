@@ -18,7 +18,7 @@ To our knowledge, there is no prior analysis of phishing campaigns based on indu
 We will collect and analyze phishing email datasets based on industry, and create a set of guidelines per industry. We will look at the structure and techniques used, for eventual filtering. Final goal will be to create a Google Chrome extension to filter phishing emails based on industry.
 
 Our experimental environment consists of a Windows 10 VM. Tools Include:
--CouchDB
+* CouchDB
 
 Industries we are most focused on include
 - Banking/Insurance - Enron Dataset
