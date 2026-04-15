@@ -52,7 +52,36 @@ Information from these initial analysis were be used to start the framework of t
 
 ## Email.ps1
 
-[]
+### Connecting to OpenPop
+
+The email.ps1 Powershell script facilitates communication between the extension and the Python filtering program, and also gets and stores the user’s emails to be filtered. It does this by using the OpenPop service, a Pop3 service that connects to email servers to fetch emails. This is authenticated by an app password from the user’s Google account.
+
+To open a connection to the server, we need to define the server, which in this case is pop.gmail.com, since we are connecting to a google account. Port 995 is the port used for secure connections to the server, as the server will reject unsecured connections (This is also defined by the “true” value of “enableSSL”). The username is the user’s email address with “recent:” added to the beginning of it. The “recent” tag tells OpenPop to get all of the emails less than 30 days old, even if they had been read before. This allows the script to get emails that have already been used once, so it can continuously filter existing emails.
+
+<img width="706" height="436" alt="Screenshot 2026-04-15 at 1 40 03 PM" src="https://github.com/user-attachments/assets/e312567d-226a-4c58-a1a7-5c419fa5ed24" />
+
+The password is encrypted and placed in a file on the user’s computer. To encrypt the password, we used the following powershell command outside of the script:
+```
+PS C:\Windows\system32> "[app password]" | ConvertTo-SecureString -AsPlainText -Force | ConvertFrom-SecureString | Out-File "C:\Users\champuser\Desktop\AppPassword.txt"
+```
+
+This stores the app password in an encrypted file on the user’s desktop. We can then use that file in the email.ps1 script to securely send the password to the email server for authentication by simply converting it from the secure string.
+
+Finally, now that all of our variables are defined, we can connect to the Gmail OpenPop server and get the emails.
+
+### Get_Email
+
+The Get_Email function gets the emails from the OpenPop server, and stores them in a pscustomobject and later a list. It first gets the amount of messages stored in the server, then loops through them to store their contents in a pscustomobject. It also checks whether the information is stored as HTML or plain text, to make sure it accurately records the emails.
+
+<img width="778" height="564" alt="Screenshot 2026-04-15 at 1 40 32 PM" src="https://github.com/user-attachments/assets/68d318b9-c634-474b-9be8-bcddad088ffc" />
+
+The contents of the pscustomobject are then put into a list, which can be outputted to other formats readable by other portions of the Desktop Module. Later in the script, this function is used to export the emails to a csv file, which is what the PhishPhilter python program is designed to take for scanning.
+
+<img width="479" height="53" alt="Screenshot 2026-04-15 at 1 40 55 PM" src="https://github.com/user-attachments/assets/a0afcf32-278a-47e3-bacc-202ad49034cb" />
+
+Once the emails have been gathered, the script closes the session and clears the cache, then sends the csv file with the emails to phish_philter.py for scanning and eventual results to the user.
+
+<img width="458" height="86" alt="Screenshot 2026-04-15 at 1 41 11 PM" src="https://github.com/user-attachments/assets/ef4b3bee-ceb7-49d6-ac9f-f1d8f6f48713" />
 
 ## CouchDB
 
