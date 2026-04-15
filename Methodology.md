@@ -38,6 +38,8 @@ Datasets from:
 * [PhishOFE Dataset - A Phishing URL Dataset](https://ieee-dataport.org/documents/phishofe-dataset-phishing-url-dataset)
 * [StealthPhisher Phishing Attack Dataset](https://ieee-dataport.org/documents/stealthphisher-phishing-attack-dataset)
 
+> These datasets were used to create initial wordbanks for filtering emails based on industry.
+
 ### Initial Analysis
 
 We went through the existing datasets and analyze techniques and structure of phishing emails. Some keywords and notes can be found here:
