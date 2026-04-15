@@ -89,4 +89,18 @@ Once the emails have been gathered, the script closes the session and clears the
 
 ## Chrome Extension
 
-[]
+Chrome Extension
+The chrome extension is the single occupant of the Extension Module, and is the user-facing portion of the project. The extension adds the ability for the user to turn on the extension, which highlights suspicious emails in the user’s inbox. The extension consists of a manifest, and a content script. The manifest defines the permissions the extension needs to function, as well as the content script that actually allows the user to interact with the extension.
+
+<img width="544" height="246" alt="Screenshot 2026-04-15 at 1 56 08 PM" src="https://github.com/user-attachments/assets/a615402c-7822-46c8-bcbf-14abdddc8b31" />
+
+We originally were going to use a background service worker to do these things, however in testing we discovered that the background scripts in an extension run too early in the initialization of the webpage to be able to interact with the HTML of the page. Moving this functionality to a content script eliminates that problem.
+
+Our content script currently adds a button at the top of the page that the user clicks to highlight the suspicious emails in red. It does this with the use of the “querySelectorAll” javascript function, which allows us to select a specific HTML element to use. We have two of these in the content script, one for the email’s row HTML element, which is “.zA.yO,” and another for the email subject, which is stored under the “.bog” element.
+
+<img width="536" height="312" alt="Screenshot 2026-04-15 at 1 56 34 PM" src="https://github.com/user-attachments/assets/b69f383e-c095-4033-88f7-6eaf85249cf2" />
+
+The content script then uses the subject element to identify which emails need to be highlighted, then highlights the entire row of the email using the email row element.
+
+<img width="790" height="359" alt="Screenshot 2026-04-15 at 1 55 47 PM" src="https://github.com/user-attachments/assets/db35fdff-34e8-4e19-95bc-1b5855d71938" />
+
