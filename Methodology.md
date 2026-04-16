@@ -94,6 +94,11 @@ Once the emails have been gathered, the script closes the session and clears the
 Enable CORS
 * ``curl -X PUT http://admin:password@localhost:5984/_node/_local/_config/cors/origins -d "\"chrome-extension://(chrome-id)\"" ``
 
+CouchDB Configuration
+
+<img width="530" height="237" alt="image" src="https://github.com/user-attachments/assets/8c4193dd-d35f-40f4-8fce-e5b3cb4cafb8" />
+
+
 
 ## Chrome Extension
 
