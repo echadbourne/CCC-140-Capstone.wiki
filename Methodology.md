@@ -91,6 +91,7 @@ Once the emails have been gathered, the script closes the session and clears the
 
 ## CouchDB
 
+Enable CORS
 * ``curl -X PUT http://admin:password@localhost:5984/_node/_local/_config/cors/origins -d "\"chrome-extension://(chrome-id)\"" ``
 
 
