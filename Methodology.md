@@ -47,7 +47,6 @@ We went through the existing datasets and analyze techniques and structure of ph
 
 Information from these initial analysis were be used to start the framework of the filtering script, and later to develop preliminary wordbanks.
 
-
 ## PhishPhilter
 
 []
