@@ -98,7 +98,8 @@ CouchDB Configuration
 
 <img width="530" height="237" alt="image" src="https://github.com/user-attachments/assets/8c4193dd-d35f-40f4-8fce-e5b3cb4cafb8" />
 
-
+* Create "phishphilter" database
+* Create "phish" user with member perms on database with password "philter"
 
 ## Chrome Extension
 
