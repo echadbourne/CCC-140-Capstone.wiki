@@ -90,11 +90,16 @@ Once the emails have been gathered, the script closes the session and clears the
 <img width="458" height="86" alt="Screenshot 2026-04-15 at 1 41 11 PM" src="https://github.com/user-attachments/assets/ef4b3bee-ceb7-49d6-ac9f-f1d8f6f48713" />
 
 ## CouchDB
-CouchDB is an Apache database that PhishPhilter uses to locally store the results of the detected suspicious emails and works as a middleman between the detection scripts and the extension. The database is run locally on the default port of 5984 and is configured to allow the extension pull from the database. CouchDB contains two databases: "phishphilter" and "_users". The "phishphilter" database is where the records of the suspicious emails are stored. The PhishPhilter script creates a JSON object containing the detected emails and creates a new document in the database, and then the extension pulls those documents when determing what emails to highlight on the browser. The "_users" database contains the information of all the users, most importantly the "phish" user. This user is a member of the "phishphilter" database and is used to perform all the POST and GET requests 
+CouchDB is an Apache database that PhishPhilter uses to locally store the results of the detected suspicious emails and works as a middleman between the detection scripts and the extension. The database is run locally on the default port of 5984 and is configured to allow the extension pull from the database. CouchDB contains two databases: "phishphilter" and "_users". The "phishphilter" database is where the records of the suspicious emails are stored. The PhishPhilter script creates a JSON object containing the detected emails and creates a new document in the database, and then the extension pulls those documents when determing what emails to highlight on the browser. The "_users" database contains the information of all the users, most importantly the "phish" user. This user is a member of the "phishphilter" database and is used to perform all the POST and GET requests to the database. 
 
 CouchDB Configuration
+CouchDB is installed using the [msi file from the Apache website](https://couchdb.apache.org/#download). Run the installer and use the default CouchDB filepath and create and save the admin credentials. Head to CouchDB's filepath and configure the local.ini as seen below.
 
 <img width="530" height="237" alt="image" src="https://github.com/user-attachments/assets/8c4193dd-d35f-40f4-8fce-e5b3cb4cafb8" />
+
+The database is set to localhost to prevent outside requests, and the "require_valid_user" and "WWW-Authenticate" options are set to allow the browser extension to make GET requests to the database, as it gets blocked. Start CouchDB after configuring local.ini and navigate to the admin homepage of http://127.0.0.1:5984/_utils/#
+
+ Browser extensions have built-in protections to prevent them from accessing information outside their space, so CORS needs to be enabled to allow for it to access the database. 
 
 Enable CORS
 * ``curl -X PUT http://admin:password@localhost:5984/_node/_local/_config/cors/origins -d "\"chrome-extension://(chrome-id)\"" ``
