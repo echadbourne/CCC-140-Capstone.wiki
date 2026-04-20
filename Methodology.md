@@ -90,15 +90,14 @@ Once the emails have been gathered, the script closes the session and clears the
 <img width="458" height="86" alt="Screenshot 2026-04-15 at 1 41 11 PM" src="https://github.com/user-attachments/assets/ef4b3bee-ceb7-49d6-ac9f-f1d8f6f48713" />
 
 ## CouchDB
-CouchDB is an apache database that Phishphilter uses to locally store the results of the detected suspicious emails and works as a middleman between the detection scripts and the extension. The database is installed with [msi file from CouchDB's website](https://couchdb.apache.org/#download) and run the installer. It uses the default CouchDB filepath and admin credentials are created at this stage. After the installer head to the local.ini file 
+CouchDB is an Apache database that PhishPhilter uses to locally store the results of the detected suspicious emails and works as a middleman between the detection scripts and the extension. The database is run locally on the default port of 5984 and is configured to allow the extension pull from the database. CouchDB contains two databases: "phishphilter" and "_users". The "phishphilter" database is where the records of the suspicious emails are stored. The PhishPhilter script creates a JSON object containing the detected emails and creates a new document in the database, and then the extension pulls those documents when determing what emails to highlight on the browser.
+
+CouchDB Configuration
 
 <img width="530" height="237" alt="image" src="https://github.com/user-attachments/assets/8c4193dd-d35f-40f4-8fce-e5b3cb4cafb8" />
 
 Enable CORS
 * ``curl -X PUT http://admin:password@localhost:5984/_node/_local/_config/cors/origins -d "\"chrome-extension://(chrome-id)\"" ``
-
-CouchDB Configuration
-
 
 
 * Create "phishphilter" database
