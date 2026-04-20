@@ -90,7 +90,7 @@ Once the emails have been gathered, the script closes the session and clears the
 <img width="458" height="86" alt="Screenshot 2026-04-15 at 1 41 11 PM" src="https://github.com/user-attachments/assets/ef4b3bee-ceb7-49d6-ac9f-f1d8f6f48713" />
 
 ## CouchDB
-
+CouchDB is an apache database that Phishphilter uses to locally store the results of the detected suspicious emails and works as a middleman between the detection scripts and the extension. The database is installed with [msi file from CouchDB's website](https://couchdb.apache.org/#download) and run the installer. It uses the default CouchDB filepath and admin credentials are created at this stage. 
 
 
 Enable CORS
