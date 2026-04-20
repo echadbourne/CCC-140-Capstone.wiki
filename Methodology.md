@@ -97,7 +97,9 @@ CouchDB is installed using the [msi file from the Apache website](https://couchd
 
 <img width="530" height="237" alt="image" src="https://github.com/user-attachments/assets/8c4193dd-d35f-40f4-8fce-e5b3cb4cafb8" />
 
-The database is set to localhost to prevent outside requests, and the "require_valid_user" and "WWW-Authenticate" options are set to allow the browser extension to make GET requests to the database, as it gets blocked. Start CouchDB after configuring local.ini and navigate to the admin homepage of http://127.0.0.1:5984/_utils/#. In this menu, create the "phishphilter" database as well as the "phish" user with the default "philter" password. In the settings of the "phishphilter" database, give the "phish" user member permissions to allow it to create new documents and retrieve old documents. Lastly,
+The database is set to localhost to prevent outside requests, and the "require_valid_user" and "WWW-Authenticate" options are set to allow the browser extension to make GET requests to the database, as it gets blocked. Start CouchDB after configuring local.ini and navigate to the admin homepage of http://127.0.0.1:5984/_utils/#. 
+
+In this menu, create the "phishphilter" database as well as the "phish" user with the default "philter" password. In the settings of the "phishphilter" database, give the "phish" user member permissions to allow it to create new documents and retrieve old documents. Lastly,
 browser extensions have built-in protections to prevent them from accessing information outside their space, so CORS needs to be enabled to allow for it to access the database. To enable CORS, in command line use ``curl -X PUT http://admin:password@localhost:5984/_node/_local/_config/cors/origins -d "\"chrome-extension://(PhishPhilter-chrome-id)\"" `` to allow for requests from specifically the PhishPhilter extension.
 
 ## Chrome Extension
