@@ -54,7 +54,7 @@ Using the wordbanks as a reference, 15 emails styled around different industries
 
 ## PhishPhilter.py
 
-The PhishPhilter.py Python script filters the contents of a CSV file by matching the data against strings in a word bank dictionary, and then exports it by default as a JSON object to the local database, however it can also export it as CSV files as well.
+The PhishPhilter.py Python script filters the contents of a CSV file by matching the data against strings in a word bank dictionary, and then exports it by default as a JSON object to the local database, however it can also export it as CSV files as well. The script primarily uses the PANDAS python library, which 
 
 ## Email.ps1
 
