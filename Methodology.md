@@ -109,11 +109,11 @@ The chrome extension is the single occupant of the Extension Module, and is the 
 
 We originally were going to use a background service worker to do these things, however in testing we discovered that the background scripts in an extension run too early in the initialization of the webpage to be able to interact with the HTML of the page. Moving this functionality to a popup script eliminates that problem.
 
-The popup script, when run, first gets the last 5 entries from the local database of "hits" and extracts the data, primarily saving the subjects of the emails determined to be suspicious. It then runs the "highlight" function, which compares the subjects of the displayed emails to the subjects of the suspicious emails, and highlights them. 
+The popup script, when run, first gets the last 5 entries from the local database of "hits" and extracts the data, primarily saving the subjects of the emails determined to be suspicious. It then runs the "highlight" function, which compares the subjects of the displayed emails to the subjects of the suspicious emails, and highlights them. The popup script can be turned "on" and "off" via buttons located on the popup.
 
 <img width="830" height="535" alt="Screenshot 2026-04-21 at 5 24 03 PM" src="https://github.com/user-attachments/assets/b1c59a8c-4a69-4922-b61d-85891687e4fa" />
 
-Our popup script has buttons to turn on and off the highlighting of the suspicious emails in red. It does this with the use of the “querySelectorAll” javascript function, which allows us to select a specific HTML element to use, and by indicating these elements should only be turned red when the status of the popup is "on". We have two "querySelectorAll" elements in the popup script, one for the email’s row HTML element, which is “.zA” and another for the email subject, which is stored under the “.bog” element.
+The highlight function gets the elements of the email subjects and rows, and highlights them based on the information from the database. It does this with the use of the “querySelectorAll” javascript function, which allows us to select a specific HTML element to use, and by indicating these elements should only be turned red when the status of the popup is "on." We have two "querySelectorAll" elements in the popup script, one for the email’s row HTML element, which is “.zA” and another for the email subject, which is stored under the “.bog” element.
 
 <img width="706" height="171" alt="Screenshot 2026-04-21 at 5 20 06 PM" src="https://github.com/user-attachments/assets/83916efe-e11f-4301-864d-2dbbe1de7dc7" />
 
