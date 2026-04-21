@@ -92,7 +92,7 @@ Once the emails have been gathered, the script closes the session and clears the
 ## CouchDB
 CouchDB is an Apache database that PhishPhilter uses to locally store the results of the detected suspicious emails and works as a middleman between the detection scripts and the extension. The database is run locally on the default port of 5984 and is configured to allow the extension pull from the database. CouchDB contains two databases: "phishphilter" and "_users". The "phishphilter" database is where the records of the suspicious emails are stored. The PhishPhilter script creates a JSON object containing the detected emails and creates a new document in the database, and then the extension pulls those documents when determing what emails to highlight on the browser. The "_users" database contains the information of all the users, most importantly the "phish" user. This user is a member of the "phishphilter" database and is used to perform all the POST and GET requests to the database. 
 
-CouchDB Configuration
+### CouchDB Configuration
 CouchDB is installed using the [msi file from the Apache website](https://couchdb.apache.org/#download). Run the installer and use the default CouchDB filepath and create and save the admin credentials. Head to CouchDB's filepath and configure the local.ini as seen below.
 
 <img width="530" height="237" alt="image" src="https://github.com/user-attachments/assets/8c4193dd-d35f-40f4-8fce-e5b3cb4cafb8" />
