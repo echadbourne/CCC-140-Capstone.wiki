@@ -63,7 +63,11 @@ After the file is converted into a dataframe, it must be parsed for the suspicio
 
 <img width="782" height="142" alt="image" src="https://github.com/user-attachments/assets/c70edc27-5973-45b7-82d7-1958d8f4dadf" />
 
+The script uses wordbanks and labels to identify the suspicious emails within the email dataframes provided to it. To allow for better customization and persistence of this information, the wordbanks and labels are stored in JSON files outside the script. To use these files, the “import_wordbank_json” and “import_labels_json” functions are used to read the JSON files and load them into the local dictionaries in the script. The “export_wordbank_json” and “export_labels_json” are used to export the local dictionaries to the JSON files to save any changes made to them.
 
+<img width="777" height="457" alt="image" src="https://github.com/user-attachments/assets/82e2b106-6fba-466f-acfc-b96db2220fc5" />
+
+The previous functions can work in conjunction with the “import_wordbank” function, which allows for the user to import a new word bank from a text file. 
 
 
 
