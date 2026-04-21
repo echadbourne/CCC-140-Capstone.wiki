@@ -69,7 +69,21 @@ The script uses wordbanks and labels to identify the suspicious emails within th
 
 The previous functions can work in conjunction with the “import_wordbank” function, which allows for the user to import a new word bank from a text file. 
 
+<img width="773" height="215" alt="image" src="https://github.com/user-attachments/assets/492e740a-97e5-40ad-8fce-d8cc19a5286c" />
 
+Once the dataframe is parsed, the results are exported in two ways. The default option, which uses the “export_phish_db” function, exports the filtered emails to the local CouchDB database as a JSON document. The secondary option, which uses the “export_phish_db” function, exports the data as a CSV file. The second option can only be used through the manual use of the python script.
+
+<img width="1521" height="262" alt="image" src="https://github.com/user-attachments/assets/5a72bc99-13de-493b-a9ce-95220b464d0f" />
+
+The “is_phish” function is the main function of the script and combines all the other functions to perform the complete filtering of the provided file. For each word bank and each label provided, the function creates a dataframe of the provided csv file, parses it for the words in the wordbanks, keeping a counter of the total number of matches, and stores any matching data into an appended temporary list. The list is then exported and the process is repeated until all wordbanks have been checked.
+
+<img width="805" height="621" alt="image" src="https://github.com/user-attachments/assets/54e5d39d-a82b-4fdd-b49d-3544666acc69" />
+
+Lastly, when the script is executed, it will import the wordbanks and labels and run the “is_phish” function to parse whatever file is given as an argument.
+
+<img width="718" height="125" alt="image" src="https://github.com/user-attachments/assets/7cc1f55e-5581-4b07-9cf9-39272135c5f5" />
+
+The python script also contains some extraneous functions, such as “print_summary” and “print_version” which provide some information about the script but does not affect the its main process.
 
 
 ## Email.ps1
