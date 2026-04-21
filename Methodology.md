@@ -52,9 +52,9 @@ Information from these initial analysis were be used to start the framework of t
 ### Create Phishing Emails
 Using the wordbanks as a reference, 15 emails styled around different industries will be sent by the bob account to the alice account. 10 of the emails will be benign emails, while the other 5 will be phishing emails containing techniques and phrases mentioned in the wordbanks.
 
-## PhishPhilter
+## PhishPhilter.py
 
-[]
+The PhishPhilter.py Python script filters the contents of a CSV file by matching the data against strings in a word bank dictionary, and then exports it by default as a JSON object to the local database, however it can also export it as CSV files as well.
 
 ## Email.ps1
 
