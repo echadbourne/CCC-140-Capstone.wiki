@@ -103,7 +103,6 @@ Lastly, browser extensions have built-in protections to prevent them from access
 
 ## Chrome Extension
 
-Chrome Extension
 The chrome extension is the single occupant of the Extension Module, and is the user-facing portion of the project. The extension adds the ability for the user to turn on the extension, which highlights suspicious emails in the user’s inbox. The extension consists of a manifest, and a content script. The manifest defines the permissions the extension needs to function, as well as the content script that actually allows the user to interact with the extension.
 
 <img width="544" height="246" alt="Screenshot 2026-04-15 at 1 56 08 PM" src="https://github.com/user-attachments/assets/a615402c-7822-46c8-bcbf-14abdddc8b31" />
