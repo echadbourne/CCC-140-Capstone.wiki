@@ -118,3 +118,5 @@ The content script then uses the subject element to identify which emails need t
 
 <img width="790" height="359" alt="Screenshot 2026-04-15 at 1 55 47 PM" src="https://github.com/user-attachments/assets/db35fdff-34e8-4e19-95bc-1b5855d71938" />
 
+<img width="783" height="487" alt="image" src="https://github.com/user-attachments/assets/a20edc4d-44d1-4ff0-9903-e6f2ff77e17e" />
+
