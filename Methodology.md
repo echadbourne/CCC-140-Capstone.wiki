@@ -42,7 +42,7 @@ Datasets from:
 
 ### Initial Analysis
 
-We went through the existing datasets and analyze techniques and structure of phishing emails. Some keywords and notes can be found here:
+Some keywords and notes of an initial analysis of the datasets' techniques and structures can be found here:
 - [[Email Categories and Analysis]]
 
 Information from these initial analysis were be used to start the framework of the filtering script, and later to develop preliminary wordbanks.
@@ -92,18 +92,18 @@ The python script also contains some extraneous functions, such as “print_summ
 
 The email.ps1 Powershell script facilitates communication between the extension and the Python filtering program, and also gets and stores the user’s emails to be filtered. It does this by using the OpenPop service, a Pop3 service that connects to email servers to fetch emails. This is authenticated by an app password from the user’s Google account.
 
-To open a connection to the server, we need to define the server, which in this case is pop.gmail.com, since we are connecting to a google account. Port 995 is the port used for secure connections to the server, as the server will reject unsecured connections (This is also defined by the “true” value of “enableSSL”). The username is the user’s email address with “recent:” added to the beginning of it. The “recent” tag tells OpenPop to get all of the emails less than 30 days old, even if they had been read before. This allows the script to get emails that have already been used once, so it can continuously filter existing emails.
+To open a connection to the server, the server needs to be defined, which in this case is pop.gmail.com, since it is connecting to a google account. Port 995 is the port used for secure connections to the server, as the server will reject unsecured connections (This is also defined by the “true” value of “enableSSL”). The username is the user’s email address with “recent:” added to the beginning of it. The “recent” tag tells OpenPop to get all of the emails less than 30 days old, even if they had been read before. This allows the script to get emails that have already been used once, so it can continuously filter existing emails.
 
 <img width="706" height="436" alt="Screenshot 2026-04-15 at 1 40 03 PM" src="https://github.com/user-attachments/assets/e312567d-226a-4c58-a1a7-5c419fa5ed24" />
 
-The password is encrypted and placed in a file on the user’s computer. To encrypt the password, we used the following powershell command outside of the script:
+The password is encrypted and placed in a file on the user’s computer. To encrypt the password, the following powershell command was used outside of the script:
 ```
 PS C:\Windows\system32> "[app password]" | ConvertTo-SecureString -AsPlainText -Force | ConvertFrom-SecureString | Out-File "C:\Users\champuser\Desktop\AppPassword.txt"
 ```
 
-This stores the app password in an encrypted file on the user’s desktop. We can then use that file in the email.ps1 script to securely send the password to the email server for authentication by simply converting it from the secure string.
+This stores the app password in an encrypted file on the user’s desktop. That file can then be used in the email.ps1 script to securely send the password to the email server for authentication by simply converting it from the secure string.
 
-Finally, now that all of our variables are defined, we can connect to the Gmail OpenPop server and get the emails.
+Finally, now that all of the variables are defined, the script can then connect to the Gmail OpenPop server and get the emails.
 
 ### Get_Email
 
@@ -137,13 +137,13 @@ The chrome extension is the single occupant of the Extension Module, and is the 
 
 <img width="541" height="274" alt="Screenshot 2026-04-21 at 5 19 03 PM" src="https://github.com/user-attachments/assets/252c3b95-7d20-4772-9eb4-81252398140c" />
 
-We originally were going to use a background service worker to do these things, however in testing we discovered that the background scripts in an extension run too early in the initialization of the webpage to be able to interact with the HTML of the page. Moving this functionality to a popup script eliminates that problem.
+Originally a background service worker was going to be used to do these things, however in testing it was discovered that the background scripts in an extension run too early in the initialization of the webpage to be able to interact with the HTML of the page. Moving this functionality to a popup script eliminates that problem.
 
 The popup script, when run, first gets the last 5 entries from the local database of "hits" and extracts the data, primarily saving the subjects of the emails determined to be suspicious. It then runs the "highlight" function, which compares the subjects of the displayed emails to the subjects of the suspicious emails, and highlights them. The popup script can be turned "on" and "off" via buttons located on the popup.
 
 <img width="830" height="535" alt="Screenshot 2026-04-21 at 5 24 03 PM" src="https://github.com/user-attachments/assets/b1c59a8c-4a69-4922-b61d-85891687e4fa" />
 
-The highlight function gets the elements of the email subjects and rows, and highlights them based on the information from the database. It does this with the use of the “querySelectorAll” javascript function, which allows us to select a specific HTML element to use, and by indicating these elements should only be turned red when the status of the popup is "on." We have two "querySelectorAll" elements in the popup script, one for the email’s row HTML element, which is “.zA” and another for the email subject, which is stored under the “.bog” element.
+The highlight function gets the elements of the email subjects and rows, and highlights them based on the information from the database. It does this with the use of the “querySelectorAll” javascript function, which allows us to select a specific HTML element to use, and by indicating these elements should only be turned red when the status of the popup is "on." There are two "querySelectorAll" elements in the popup script, one for the email’s row HTML element, which is “.zA” and another for the email subject, which is stored under the “.bog” element.
 
 <img width="706" height="171" alt="Screenshot 2026-04-21 at 5 20 06 PM" src="https://github.com/user-attachments/assets/83916efe-e11f-4301-864d-2dbbe1de7dc7" />
 
