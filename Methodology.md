@@ -53,8 +53,20 @@ Information from these initial analysis were be used to start the framework of t
 Using the wordbanks as a reference, 15 emails styled around different industries will be sent by the bob account to the alice account. 10 of the emails will be benign emails, while the other 5 will be phishing emails containing techniques and phrases mentioned in the wordbanks.
 
 ## PhishPhilter.py
+The PhishPhilter.py Python script filters the contents of a CSV file by matching the data against strings in a word bank dictionary, and then exports it by default as a JSON object to the local database, however it can also export it as CSV files as well. The script primarily uses the PANDAS python library, which takes data and organizes it into data frames to be manipulated. 
 
-The PhishPhilter.py Python script filters the contents of a CSV file by matching the data against strings in a word bank dictionary, and then exports it by default as a JSON object to the local database, however it can also export it as CSV files as well. The script primarily uses the PANDAS python library, which 
+The “get_file” function uses Pandas’ native “read_csv” function to convert the csv file into a dataframe. Given the potentially large amount of emails that an account could have, the dataframe is chunked, allowing for the program to store and later parse the data more efficiently. The “check_extension” function serves to ensure that the file provided to the “get_file” function is a CSV file and prevent any incompatibility errors with the “read_csv” function.
+
+<img width="778" height="302" alt="image" src="https://github.com/user-attachments/assets/186ffa3e-62a0-4952-9814-4cfaaf4c10ad" />
+
+After the file is converted into a dataframe, it must be parsed for the suspicious words found in the word banks. The “check_chunk” function takes the given chunked dataframe and checks each chunk for any of the words found in the given word bank. Before parsing, the function checks whether or not the columns match the given label name, and if not it throws an error and skips the search.
+
+<img width="782" height="142" alt="image" src="https://github.com/user-attachments/assets/c70edc27-5973-45b7-82d7-1958d8f4dadf" />
+
+
+
+
+
 
 ## Email.ps1
 
